@@ -1,5 +1,5 @@
 id	file	line	state	priority	en	terms	zh	note
-f11e01eecd	AllaganMarket/AllaganMarket.json	4	hardcoded	P0	Get your retainer sales organized, track active sales, historical sales and undercutting!		整理你的僱員出售品，追蹤出售中的商品、出售記錄與削價！	glossary: undercut=削價
+f11e01eecd	AllaganMarket/AllaganMarket.json	4	hardcoded	P0	Get your retainer sales organized, track active sales, historical sales and undercutting!		整理你的僱員出售品，追蹤出售中的商品、出售記錄與壓價！	glossary: undercut=壓價
 6485f32782	AllaganMarket/AllaganMarket.json	5	hardcoded	P0	Allagan Market's primary purpose is to provide a list of all retainer listings/sales across all characters.\n\nIt'll do it's best to track your sales but it works best when it's always on!	!Market=市場#Addon:6556:0	Allagan Market 的主要用途是列出所有角色的僱員上架商品與出售品。\n\n它會盡力追蹤你的出售狀況，但保持常駐開啟時效果最好！	glossary: listing=上架商品; reject Market: part of the plugin name Allagan Market
 a2e659c66b	AllaganMarket/AllaganMarketPlugin.cs	174	parser	-	Feature			
 33b1460cc8	AllaganMarket/AllaganMarketPlugin.cs	179	parser	-	Column			
@@ -151,8 +151,8 @@ e3eec12d16	AllaganMarket/Features/GameIntegrationsFeature.cs	13	translate	P1	Gam
 5860368f0f	AllaganMarket/Features/MiscFeature.cs	19	translate	P1	Miscellaneous features that improve your overall experience.		改善整體體驗的各種功能。	
 d68769ada5	AllaganMarket/Features/OverlaysFeature.cs	16	translate	P1	Overlays		覆蓋層	
 3822746e6f	AllaganMarket/Features/OverlaysFeature.cs	19	translate	P1	Activate overlays that will appear when certain parts of the game UI are present.	!the Game=遊戲開始#Action:8961:0	啟用在遊戲特定介面出現時顯示的覆蓋層。	reject the Game: Addon menu label 遊戲開始, not the game itself
-ceb2ee2c35	AllaganMarket/Features/UndercutsFeature.cs	17	translate	P1	Undercuts		削價	glossary: undercut=削價
-aedd4396f9	AllaganMarket/Features/UndercutsFeature.cs	19	translate	P1	How should undercuts be handled?		要如何處理削價？	
+ceb2ee2c35	AllaganMarket/Features/UndercutsFeature.cs	17	translate	P1	Undercuts		壓價	glossary: undercut=壓價
+aedd4396f9	AllaganMarket/Features/UndercutsFeature.cs	19	translate	P1	How should undercuts be handled?		要如何處理壓價？	
 856cd5b821	AllaganMarket/GameInterop/ContainerInfo.cs	42	log	-	Sequence: {0}, Number of Items: {1}, Container ID: {2}, Start/Finish: {3}, InventoryType: {4}	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0;ID=編號#Addon:1897:0		debug string
 936a28f8a2	AllaganMarket/GameInterop/RetainerMarketItemPrice.cs	46	log	-	Slot: {0}, Unit Price: {1}, Sequence: {2}, Container ID: {3}	ID=編號#Addon:1897:0		debug string
 fe68c54cf4	AllaganMarket/GlobalSuppressions.cs	6	preserve	-	StyleCop.CSharp.DocumentationRules			
@@ -232,10 +232,10 @@ f1afa5ffa5	AllaganMarket/Services/ConfigurationLoaderService.cs	77	preserve	-	Sa
 8d5794988d	AllaganMarket/Services/ConfigurationLoaderService.cs	128	preserve	-	SoldItems.csv			
 5707935ffb	AllaganMarket/Services/ConfigurationLoaderService.cs	131	preserve	-	MarketPriceCache.csv			
 5dbf17593e	AllaganMarket/Services/DtrService.cs	31	internal-id	-	Allagan Market(Undercuts)	Market=市場#Addon:6556:0		DTR entry title, the bar entry ID
-d618e1e3d9	AllaganMarket/Services/DtrService.cs	82	translate	P0	undercuts		件被削價	glossary: undercut=削價
-b042d625a9	AllaganMarket/Services/DtrService.cs	85	translate	P0	undercut		件被削價	glossary: undercut=削價
+d618e1e3d9	AllaganMarket/Services/DtrService.cs	82	translate	P0	undercuts		件被壓價	glossary: undercut=壓價
+b042d625a9	AllaganMarket/Services/DtrService.cs	85	translate	P0	undercut	undercut=壓價#glossary	件被壓價	glossary: undercut=壓價
 01e4922c86	AllaganMarket/Services/DtrService.cs	88	preserve	-	{0} {1}			
-5bb631b1b7	AllaganMarket/Services/DtrService.cs	89	translate	P0	You currently have {0} undercut items	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你目前有 {0} 件道具被削價	reject You: emote target text, not the pronoun
+5bb631b1b7	AllaganMarket/Services/DtrService.cs	89	translate	P0	You currently have {0} undercut items	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;undercut=壓價#glossary	你目前有 {0} 件道具被壓價	reject You: emote target text, not the pronoun
 2e2f94fd56	AllaganMarket/Services/HighlightingService.cs	88	preserve	-	RetainerSellList			
 ce052e4e08	AllaganMarket/Services/HighlightingService.cs	89	preserve	-	RetainerSellList			
 e81f5aa33d	AllaganMarket/Services/HighlightingService.cs	90	preserve	-	RetainerList			
@@ -257,7 +257,7 @@ cee82cdc4f	AllaganMarket/Services/ImGuiMenus.cs	38	translate	P1	More Information
 7cd6d335e8	AllaganMarket/Services/ImGuiMenus.cs	58	translate	P1	More Information		更多資訊	
 11bce72f08	AllaganMarket/Services/ImGuiMenus.cs	63	translate	P1	Open Crafting Log	Crafting Log=製作筆記#Addon:1400:0	開啟製作筆記	
 78df7c5aad	AllaganMarket/Services/ImGuiMenus.cs	68	translate	P1	Mark as Updated	!Mark=標記記號#Addon:636:0;Updated=更新#Addon:11189:0	標記為已更新	reject Mark: map marker, here the verb mark
-a167277433	AllaganMarket/Services/ImGuiMenus.cs	74	translate	P1	Undercut Settings:		削價設定：	
+a167277433	AllaganMarket/Services/ImGuiMenus.cs	74	translate	P1	Undercut Settings:	undercut=壓價#glossary	壓價設定：	
 d7bb03e067	AllaganMarket/Services/ImGuiMenus.cs	78	translate	P1	Use Default		使用預設值	
 22da7a9bce	AllaganMarket/Services/ImGuiMenus.cs	84	translate	P1	Any		任意	
 44ba06e3a1	AllaganMarket/Services/ImGuiMenus.cs	91	translate	P1	NQ Only	NQ=普通#Addon:1434:0	僅普通	
@@ -276,12 +276,12 @@ c00d10bd44	AllaganMarket/Services/MarketPriceUpdaterService.cs	79	log	-	ItemRequ
 be40993989	AllaganMarket/Services/MarketPriceUpdaterService.cs	95	log	-	New sequence ID received, resetting cached prices.			
 ec4c1a162d	AllaganMarket/Services/MarketPriceUpdaterService.cs	103	log	-	{0}			
 eb61058569	AllaganMarket/Services/MarketPriceUpdaterService.cs	109	log	-	Something went wrong while decoding the retainer market board pricing			
-4f67b07fab	AllaganMarket/Services/NotificationService.cs	167	translate	P0	You have been undercut by {0} for {1}	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你的 {1} 被以 {0} 削價了	reject You: emote target text, not the pronoun
+4f67b07fab	AllaganMarket/Services/NotificationService.cs	167	translate	P0	You have been undercut by {0} for {1}	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;undercut=壓價#glossary	你的 {1} 被以 {0} 壓價了	reject You: emote target text, not the pronoun
 ed5a777332	AllaganMarket/Services/NotificationService.cs	167	preserve	-	C			
-a6d7d8fbdc	AllaganMarket/Services/NotificationService.cs	175	translate	P0	You have been undercut on {0} items.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你有 {0} 件道具被削價。	reject You: emote target text, not the pronoun
-8a53c2f5f1	AllaganMarket/Services/NotificationService.cs	197	translate	P0	You have been undercut by {0} on {1} {2} you are selling.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你正在出售的 {1} 個 {2} 被以 {0} 削價。	reject You: emote target text, not the pronoun
+a6d7d8fbdc	AllaganMarket/Services/NotificationService.cs	175	translate	P0	You have been undercut on {0} items.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;undercut=壓價#glossary	你有 {0} 件道具被壓價。	reject You: emote target text, not the pronoun
+8a53c2f5f1	AllaganMarket/Services/NotificationService.cs	197	translate	P0	You have been undercut by {0} on {1} {2} you are selling.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;undercut=壓價#glossary	你正在出售的 {1} 個 {2} 被以 {0} 壓價。	reject You: emote target text, not the pronoun
 92331bf0e4	AllaganMarket/Services/NotificationService.cs	197	preserve	-	C			
-2733e22a97	AllaganMarket/Services/NotificationService.cs	210	translate	P0	You have been undercut on {0} items that {1} is selling.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	{1} 正在出售的 {0} 件道具被削價。	reject You: emote target text, not the pronoun
+2733e22a97	AllaganMarket/Services/NotificationService.cs	210	translate	P0	You have been undercut on {0} items that {1} is selling.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;undercut=壓價#glossary	{1} 正在出售的 {0} 件道具被壓價。	reject You: emote target text, not the pronoun
 93259af410	AllaganMarket/Services/NotificationService.cs	235	translate	P0	You sold {0} {1} for {2}	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你以 {2} 售出了 {0} 個 {1}	reject You: emote target text, not the pronoun
 603cbd4495	AllaganMarket/Services/NotificationService.cs	235	preserve	-	C			
 3363ea9112	AllaganMarket/Services/RetainerMarketService.cs	110	preserve	-	RetainerSellList			
@@ -346,8 +346,8 @@ ee828a67ef	AllaganMarket/Services/UndercutService.cs	751	log	-	New Last Updated 
 29e3dcec16	AllaganMarket/Services/UndercutService.cs	855	log	-	No HQ listing received from universalis WS for {0}, removing cached prices	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0		
 cb83db88b2	AllaganMarket/Services/WindowService.cs	38	preserve	-	AllaganMarket			
 5cf8a9b03d	AllaganMarket/Settings/AddDtrBarEntrySetting.cs	10	preserve	-	AddDtrBarEntry			
-3f8fc895d5	AllaganMarket/Settings/AddDtrBarEntrySetting.cs	12	translate	P1	Add undercut notification to server info bar?	server info bar=基本情報列#glossary	在基本情報列加入削價通知？	
-d3e607c398	AllaganMarket/Settings/AddDtrBarEntrySetting.cs	15	translate	P1	Adds a entry to the server info bar that informs you of the number of items you have for sale that have been undercut.	server info bar=基本情報列#glossary;For Sale=出售#Addon:946:0;For Sale=土地購買#Addon:6365:0	在基本情報列加入一個項目，告訴你出售中的道具有幾件被削價。	
+3f8fc895d5	AllaganMarket/Settings/AddDtrBarEntrySetting.cs	12	translate	P1	Add undercut notification to server info bar?	server info bar=基本情報列#glossary;undercut=壓價#glossary	在基本情報列加入壓價通知？	
+d3e607c398	AllaganMarket/Settings/AddDtrBarEntrySetting.cs	15	translate	P1	Adds a entry to the server info bar that informs you of the number of items you have for sale that have been undercut.	server info bar=基本情報列#glossary;For Sale=出售#Addon:946:0;For Sale=土地購買#Addon:6365:0;undercut=壓價#glossary	在基本情報列加入一個項目，告訴你出售中的道具有幾件被壓價。	
 aa5965e132	AllaganMarket/Settings/AddDtrBarEntrySetting.cs	17	preserve	-	1.0.0			
 737908cea2	AllaganMarket/Settings/AddTitleMenuButtonSetting.cs	11	preserve	-	AddTitleMenuButton			
 4a529556f2	AllaganMarket/Settings/AddTitleMenuButtonSetting.cs	13	translate	P1	Add title menu button?		加入標題選單按鈕？	
@@ -362,50 +362,50 @@ c0be45488c	AllaganMarket/Settings/ChatNotifySoldItemSetting.cs	12	translate	P1	S
 60b5362c59	AllaganMarket/Settings/ChatNotifySoldItemSetting.cs	15	translate	P1	This will show a message when a sale of an item occurs. At present, this only happens when you view a retainer and AM is able to calculate if the item is sold.		道具售出時會顯示一則訊息。目前只有在你查看僱員且 AM 能判斷道具已售出時才會發生。	
 f90551136c	AllaganMarket/Settings/ChatNotifySoldItemSetting.cs	17	preserve	-	1.0.0.1			
 0a083deb46	AllaganMarket/Settings/ChatNotifyUndercutCharacterSetting.cs	14	preserve	-	ChatNotifyUndercutLoginCharacter			
-30fa855133	AllaganMarket/Settings/ChatNotifyUndercutCharacterSetting.cs	16	translate	P1	Show chat messages for undercuts for which characters?		要對哪些角色的削價顯示聊天訊息？	
-675f3aeada	AllaganMarket/Settings/ChatNotifyUndercutCharacterSetting.cs	19	translate	P1	If chat messages are enabled for undercuts, should undercuts on active characters be shown or all retainers?		若已啟用削價的聊天訊息，要顯示目前角色的削價，還是所有僱員的削價？	
+30fa855133	AllaganMarket/Settings/ChatNotifyUndercutCharacterSetting.cs	16	translate	P1	Show chat messages for undercuts for which characters?		要對哪些角色的壓價顯示聊天訊息？	
+675f3aeada	AllaganMarket/Settings/ChatNotifyUndercutCharacterSetting.cs	19	translate	P1	If chat messages are enabled for undercuts, should undercuts on active characters be shown or all retainers?		若已啟用壓價的聊天訊息，要顯示目前角色的壓價，還是所有僱員的壓價？	
 335c24c57a	AllaganMarket/Settings/ChatNotifyUndercutCharacterSetting.cs	21	preserve	-	1.0.0			
-f04aca4e50	AllaganMarket/Settings/ChatNotifyUndercutCharacterSetting.cs	30	translate	P1	Only undercuts on active character's retainers		僅目前角色僱員的削價	
+f04aca4e50	AllaganMarket/Settings/ChatNotifyUndercutCharacterSetting.cs	30	translate	P1	Only undercuts on active character's retainers		僅目前角色僱員的壓價	
 10acf6b422	AllaganMarket/Settings/ChatNotifyUndercutCharacterSetting.cs	31	translate	P1	All retainers		所有僱員	
 7c1619d73c	AllaganMarket/Settings/ChatNotifyUndercutChatTypeSetting.cs	19	preserve	-	UndercutChatType			
-75b3d78784	AllaganMarket/Settings/ChatNotifyUndercutChatTypeSetting.cs	21	translate	P1	Show chat messages on undercut - chat type		被削價時顯示聊天訊息 - 聊天類型	
-51ca21a162	AllaganMarket/Settings/ChatNotifyUndercutChatTypeSetting.cs	24	translate	P1	If `Show chat messages on undercut` is enabled, which chat channel should these messages be directed to?		若已啟用「Show chat messages on undercut」，這些訊息要送到哪個聊天頻道？	quotes the setting name as the English source writes it
+75b3d78784	AllaganMarket/Settings/ChatNotifyUndercutChatTypeSetting.cs	21	translate	P1	Show chat messages on undercut - chat type	undercut=壓價#glossary	被壓價時顯示聊天訊息 - 聊天類型	
+51ca21a162	AllaganMarket/Settings/ChatNotifyUndercutChatTypeSetting.cs	24	translate	P1	If `Show chat messages on undercut` is enabled, which chat channel should these messages be directed to?	!undercut=壓價#glossary	若已啟用「Show chat messages on undercut」，這些訊息要送到哪個聊天頻道？	quotes the setting name as the English source writes it
 7c9e0d4752	AllaganMarket/Settings/ChatNotifyUndercutChatTypeSetting.cs	26	preserve	-	1.0.0.1			
 ce542c7aed	AllaganMarket/Settings/ChatNotifyUndercutGroupingSetting.cs	18	preserve	-	UndercutGrouping			
-1a91be55f2	AllaganMarket/Settings/ChatNotifyUndercutGroupingSetting.cs	20	translate	P1	Group undercut messages by?		削價訊息的分組方式？	
-55e295dac6	AllaganMarket/Settings/ChatNotifyUndercutGroupingSetting.cs	23	translate	P1	When multiple undercuts occur, how should these be grouped together?		同時發生多筆削價時，要如何分組？	
+1a91be55f2	AllaganMarket/Settings/ChatNotifyUndercutGroupingSetting.cs	20	translate	P1	Group undercut messages by?	undercut=壓價#glossary	壓價訊息的分組方式？	
+55e295dac6	AllaganMarket/Settings/ChatNotifyUndercutGroupingSetting.cs	23	translate	P1	When multiple undercuts occur, how should these be grouped together?		同時發生多筆壓價時，要如何分組？	
 ec60f89868	AllaganMarket/Settings/ChatNotifyUndercutGroupingSetting.cs	25	preserve	-	1.0.0.1			
 c350dc0d20	AllaganMarket/Settings/ChatNotifyUndercutGroupingSetting.cs	34	translate	P1	Individually		逐筆	
 8fa2913412	AllaganMarket/Settings/ChatNotifyUndercutGroupingSetting.cs	35	translate	P1	All Together		全部合併	
 3bb4260f35	AllaganMarket/Settings/ChatNotifyUndercutGroupingSetting.cs	36	translate	P1	By Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	依道具	
 a2084b5706	AllaganMarket/Settings/ChatNotifyUndercutGroupingSetting.cs	37	translate	P1	By Retainer	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	依僱員	
 f694566458	AllaganMarket/Settings/ChatNotifyUndercutLoginChatTypeSetting.cs	19	preserve	-	UndercutLoginChatType			
-f47dac08e7	AllaganMarket/Settings/ChatNotifyUndercutLoginChatTypeSetting.cs	21	translate	P1	Show chat message for undercuts on login - chat type		登入時顯示削價聊天訊息 - 聊天類型	
+f47dac08e7	AllaganMarket/Settings/ChatNotifyUndercutLoginChatTypeSetting.cs	21	translate	P1	Show chat message for undercuts on login - chat type		登入時顯示壓價聊天訊息 - 聊天類型	
 3d16f099e1	AllaganMarket/Settings/ChatNotifyUndercutLoginChatTypeSetting.cs	24	translate	P1	If `Show chat message for undercuts on login` is enabled, which chat channel should these messages be directed to?		若已啟用「Show chat message for undercuts on login」，這些訊息要送到哪個聊天頻道？	quotes the setting name as the English source writes it
 db9d88e533	AllaganMarket/Settings/ChatNotifyUndercutLoginChatTypeSetting.cs	26	preserve	-	1.0.0.1			
 15a1065a1b	AllaganMarket/Settings/ChatNotifyUndercutLoginSetting.cs	11	preserve	-	ChatNotifyUndercutLogin			
-6aa3bd0731	AllaganMarket/Settings/ChatNotifyUndercutLoginSetting.cs	13	translate	P1	Show chat message for undercuts on login?		登入時顯示削價聊天訊息？	
-dd3ad3ca91	AllaganMarket/Settings/ChatNotifyUndercutLoginSetting.cs	16	translate	P1	When you first login should the plugin notify you of any undercuts that have occurred on your items?	plugin=插件#glossary	首次登入時，插件是否要通知你道具上發生過的削價？	
+6aa3bd0731	AllaganMarket/Settings/ChatNotifyUndercutLoginSetting.cs	13	translate	P1	Show chat message for undercuts on login?		登入時顯示壓價聊天訊息？	
+dd3ad3ca91	AllaganMarket/Settings/ChatNotifyUndercutLoginSetting.cs	16	translate	P1	When you first login should the plugin notify you of any undercuts that have occurred on your items?	plugin=插件#glossary	首次登入時，插件是否要通知你道具上發生過的壓價？	
 97f8163f0a	AllaganMarket/Settings/ChatNotifyUndercutLoginSetting.cs	18	preserve	-	1.0.0			
 dca8db00e5	AllaganMarket/Settings/ChatNotifyUndercutSetting.cs	11	preserve	-	ChatNotifyUndercut			
-af1fa9096f	AllaganMarket/Settings/ChatNotifyUndercutSetting.cs	13	translate	P1	Show chat messages on undercut?		被削價時顯示聊天訊息？	
-b7077391f5	AllaganMarket/Settings/ChatNotifyUndercutSetting.cs	16	translate	P1	Should a chat message anytime a undercut occurs on an item you are selling?		你出售中的道具每次被削價時，是否顯示聊天訊息？	
+af1fa9096f	AllaganMarket/Settings/ChatNotifyUndercutSetting.cs	13	translate	P1	Show chat messages on undercut?	undercut=壓價#glossary	被壓價時顯示聊天訊息？	
+b7077391f5	AllaganMarket/Settings/ChatNotifyUndercutSetting.cs	16	translate	P1	Should a chat message anytime a undercut occurs on an item you are selling?	undercut=壓價#glossary	你出售中的道具每次被壓價時，是否顯示聊天訊息？	
 d3aff6867e	AllaganMarket/Settings/ChatNotifyUndercutSetting.cs	18	preserve	-	1.0.0			
 51c0c4595e	AllaganMarket/Settings/HighlightingRetainerListSetting.cs	11	preserve	-	HighlightRetainerList			
 7532a60ae5	AllaganMarket/Settings/HighlightingRetainerListSetting.cs	13	translate	P1	Highlight retainer list?		標示僱員列表？	
-45909cbb01	AllaganMarket/Settings/HighlightingRetainerListSetting.cs	16	translate	P1	Should the retainer list be highlighted for undercuts and updates?		是否在僱員列表中標示削價與需要更新的項目？	
+45909cbb01	AllaganMarket/Settings/HighlightingRetainerListSetting.cs	16	translate	P1	Should the retainer list be highlighted for undercuts and updates?		是否在僱員列表中標示壓價與需要更新的項目？	
 e3710d8db7	AllaganMarket/Settings/HighlightingRetainerListSetting.cs	18	preserve	-	1.0.0.3			
 39aef4d736	AllaganMarket/Settings/HighlightingRetainerSellListSetting.cs	11	preserve	-	HighlightRetainerSellList			
 2dbd474fe4	AllaganMarket/Settings/HighlightingRetainerSellListSetting.cs	13	translate	P1	Highlight retainer sell list?		標示僱員出售列表？	
-445c3f1955	AllaganMarket/Settings/HighlightingRetainerSellListSetting.cs	16	translate	P1	Should the retainer sell list be highlighted for undercuts and updates?		是否在僱員出售列表中標示削價與需要更新的項目？	
+445c3f1955	AllaganMarket/Settings/HighlightingRetainerSellListSetting.cs	16	translate	P1	Should the retainer sell list be highlighted for undercuts and updates?		是否在僱員出售列表中標示壓價與需要更新的項目？	
 ffd7c91d53	AllaganMarket/Settings/HighlightingRetainerSellListSetting.cs	18	preserve	-	1.0.0.3			
 00d27604ea	AllaganMarket/Settings/ItemUpdatePeriodSetting.cs	9	preserve	-	m			
 72ebccc632	AllaganMarket/Settings/ItemUpdatePeriodSetting.cs	13	preserve	-	ItemUpdatePeriod			
 bff660fd56	AllaganMarket/Settings/ItemUpdatePeriodSetting.cs	15	translate	P1	Stale Pricing Period		價格過時期間	
 87326085c2	AllaganMarket/Settings/ItemUpdatePeriodSetting.cs	18	translate	P1	The plugin will mark items in yellow once their pricing is considered to be stale. How often should the plugin ask you to price check/update the item in minutes? Viewing the current offerings for an item or updating the price of an update will reset this counter.	plugin=插件#glossary;!the Price=死亡誘惑#Action:10278:0	價格被視為過時後，插件會以黃色標示道具。插件應每隔幾分鐘提醒你查價／更新道具？查看道具目前的上架商品或更新價格都會重設這個計數。	reject the Price: item name 死亡誘惑
 777f56168a	AllaganMarket/Settings/ItemUpdatePeriodSetting.cs	20	preserve	-	1.0.0			
-7d99df24af	AllaganMarket/Settings/Layout/ChatSettingLayout.cs	19	translate	P1	Undercuts - General		削價 - 一般	
-a99e68c368	AllaganMarket/Settings/Layout/ChatSettingLayout.cs	26	translate	P1	Undercuts - On Login		削價 - 登入時	
+7d99df24af	AllaganMarket/Settings/Layout/ChatSettingLayout.cs	19	translate	P1	Undercuts - General		壓價 - 一般	
+a99e68c368	AllaganMarket/Settings/Layout/ChatSettingLayout.cs	26	translate	P1	Undercuts - On Login		壓價 - 登入時	
 39f83379c5	AllaganMarket/Settings/Layout/ChatSettingLayout.cs	31	translate	P1	Item Sold	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	道具售出	
 c588d345a4	AllaganMarket/Settings/RetainerOverlayCollapsedSetting.cs	10	preserve	-	RetainerOverlayCollapsed			
 2cb5a2c675	AllaganMarket/Settings/RetainerOverlayCollapsedSetting.cs	12	translate	P1	Retainer Overlay - Collapsed?	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;overlay=覆蓋層#glossary	僱員覆蓋層 - 已收合？	
@@ -413,33 +413,33 @@ f55309f9e1	AllaganMarket/Settings/RetainerOverlayCollapsedSetting.cs	14	translat
 29ebf12660	AllaganMarket/Settings/RetainerOverlayCollapsedSetting.cs	16	preserve	-	1.0.0			
 1e0315fb14	AllaganMarket/Settings/RoundToSetting.cs	17	preserve	-	RoundTo			
 943dbaa437	AllaganMarket/Settings/RoundToSetting.cs	19	translate	P1	Round the recommended price to the nearest multiple of		將建議價格取整到最接近的倍數	
-9e42f7d417	AllaganMarket/Settings/RoundToSetting.cs	22	translate	P1	When displaying a recommended undercut price, this indicates the nearest multiple to which the recommended price is rounded to. Set to 1 if you don't want to round off the recommended pricing.		顯示建議的削價價格時，這是建議價格取整的最接近倍數。若不想取整建議價格，請設為 1。	
+9e42f7d417	AllaganMarket/Settings/RoundToSetting.cs	22	translate	P1	When displaying a recommended undercut price, this indicates the nearest multiple to which the recommended price is rounded to. Set to 1 if you don't want to round off the recommended pricing.	undercut=壓價#glossary	顯示建議的壓價價格時，這是建議價格取整的最接近倍數。若不想取整建議價格，請設為 1。	
 d566b16d8d	AllaganMarket/Settings/RoundToSetting.cs	24	preserve	-	1.0.0.1			
 22a3e7cb0a	AllaganMarket/Settings/RoundUpDownSetting.cs	18	preserve	-	RoundUpDown			
 a698551406	AllaganMarket/Settings/RoundUpDownSetting.cs	20	translate	P1	Round up or down		無條件進位或捨去	
-40375a3c1f	AllaganMarket/Settings/RoundUpDownSetting.cs	22	translate	P1	Checking this box will round the recommended price UP from the undercut calcuations. You might want to do this if you undercut by a larger number and want a visually pleasing result. Leaving the box unchecked will round DOWN.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	勾選後，削價計算出的建議價格會無條件進位。若你削價幅度較大並想要好看的數字，可以這麼做。不勾選則無條件捨去。	reject You: emote target text, not the pronoun
+40375a3c1f	AllaganMarket/Settings/RoundUpDownSetting.cs	22	translate	P1	Checking this box will round the recommended price UP from the undercut calcuations. You might want to do this if you undercut by a larger number and want a visually pleasing result. Leaving the box unchecked will round DOWN.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;undercut=壓價#glossary	勾選後，壓價計算出的建議價格會無條件進位。若你壓價幅度較大並想要好看的數字，可以這麼做。不勾選則無條件捨去。	reject You: emote target text, not the pronoun
 d1ac57fb6d	AllaganMarket/Settings/RoundUpDownSetting.cs	24	preserve	-	1.0.0.1			
 ef4a760444	AllaganMarket/Settings/SettingTypeConfiguration.cs	15	translate	P1	Chat	Chat=聊天#Addon:1212:0	聊天	
 86d5aa85ea	AllaganMarket/Settings/SettingTypeConfiguration.cs	16	translate	P1	General		一般	
-70f82ad8a6	AllaganMarket/Settings/SettingTypeConfiguration.cs	17	translate	P1	Undercutting		削價	
+70f82ad8a6	AllaganMarket/Settings/SettingTypeConfiguration.cs	17	translate	P1	Undercutting		壓價	
 dfd66983fa	AllaganMarket/Settings/SettingTypeConfiguration.cs	18	translate	P1	Features		功能	
 fb5b92ae96	AllaganMarket/Settings/SettingTypeConfiguration.cs	19	translate	P1	Overlays		覆蓋層	
 3ca7ecfff6	AllaganMarket/Settings/SettingTypeConfiguration.cs	20	translate	P1	Highlighting		標示	
 355a6dc39e	AllaganMarket/Settings/ShowRetainerOverlaySetting.cs	11	preserve	-	ShowRetainerOverlay			
 02ccdbf27a	AllaganMarket/Settings/ShowRetainerOverlaySetting.cs	13	translate	P1	Show Retainer Overlay?	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;overlay=覆蓋層#glossary	顯示僱員覆蓋層？	
-80d2e7b398	AllaganMarket/Settings/ShowRetainerOverlaySetting.cs	16	translate	P1	When enabled and you are at a retainer bell, a overlay will display on the right hand side of the retainer list, sales list and when pricing items.	overlay=覆蓋層#glossary	啟用後，當你在傳喚鈴前時，覆蓋層會顯示在僱員列表、出售列表右側以及為道具定價時。	glossary: retainer bell=傳喚鈴 (Item:7064:0 Summoning Bell)
+80d2e7b398	AllaganMarket/Settings/ShowRetainerOverlaySetting.cs	16	translate	P1	When enabled and you are at a retainer bell, a overlay will display on the right hand side of the retainer list, sales list and when pricing items.	overlay=覆蓋層#glossary;retainer bell=傳喚鈴#glossary	啟用後，當你在傳喚鈴前時，覆蓋層會顯示在僱員列表、出售列表右側以及為道具定價時。	glossary: retainer bell=傳喚鈴 (Item:7064:0 Summoning Bell)
 9a0c14b7f2	AllaganMarket/Settings/ShowRetainerOverlaySetting.cs	18	preserve	-	1.0.0			
 bdac1f068a	AllaganMarket/Settings/UndercutAllowFallbackSetting.cs	14	preserve	-	UndercutAllowFallback			
-477a838ee5	AllaganMarket/Settings/UndercutAllowFallbackSetting.cs	16	translate	P1	Undercut fallback		削價後備	
-d40a6e06e2	AllaganMarket/Settings/UndercutAllowFallbackSetting.cs	19	translate	P1	When determining if you have been undercut and there are no listings for the quality selected, should AT fallback to using a price from the other quality. i.e. there are no HQ entries, it will use NQ entries instead. 	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;NQ=普通#Addon:1434:0	判斷是否被削價時，若所選品質沒有上架商品，是否改用另一種品質的價格。例如沒有優質的項目時，會改用普通的項目。	
+477a838ee5	AllaganMarket/Settings/UndercutAllowFallbackSetting.cs	16	translate	P1	Undercut fallback	undercut=壓價#glossary	壓價後備	
+d40a6e06e2	AllaganMarket/Settings/UndercutAllowFallbackSetting.cs	19	translate	P1	When determining if you have been undercut and there are no listings for the quality selected, should AT fallback to using a price from the other quality. i.e. there are no HQ entries, it will use NQ entries instead. 	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;NQ=普通#Addon:1434:0;undercut=壓價#glossary	判斷是否被壓價時，若所選品質沒有上架商品，是否改用另一種品質的價格。例如沒有優質的項目時，會改用普通的項目。	
 d238ca2edb	AllaganMarket/Settings/UndercutAllowFallbackSetting.cs	21	preserve	-	1.1.0.9			
 fd1439ff30	AllaganMarket/Settings/UndercutBySetting.cs	14	preserve	-	UndercutBy			
-309b070312	AllaganMarket/Settings/UndercutBySetting.cs	16	translate	P1	Undercut amount		削價金額	
-3c5a72b948	AllaganMarket/Settings/UndercutBySetting.cs	19	translate	P1	When displaying a recommended undercut price, how many gil should we minus from the lowest price to come to come to the recommended price?		顯示建議的削價價格時，要從最低價扣掉多少 Gil 作為建議價格？	
+309b070312	AllaganMarket/Settings/UndercutBySetting.cs	16	translate	P1	Undercut amount	undercut=壓價#glossary	壓價金額	
+3c5a72b948	AllaganMarket/Settings/UndercutBySetting.cs	19	translate	P1	When displaying a recommended undercut price, how many gil should we minus from the lowest price to come to come to the recommended price?	undercut=壓價#glossary	顯示建議的壓價價格時，要從最低價扣掉多少 Gil 作為建議價格？	
 c0e286181a	AllaganMarket/Settings/UndercutBySetting.cs	21	preserve	-	1.0.0.1			
 e90a759cfc	AllaganMarket/Settings/UndercutComparisonSetting.cs	18	preserve	-	UndercutComparison			
-d5ca941e09	AllaganMarket/Settings/UndercutComparisonSetting.cs	20	translate	P1	Undercut comparison		削價比較	
-bc9637fd17	AllaganMarket/Settings/UndercutComparisonSetting.cs	22	translate	P1	When determining if an item is undercut, which results should be compared against? This can be changed individually per item. Items that cannot be HQ will ignore this setting.	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	判斷道具是否被削價時，要和哪些結果比較？可以針對個別道具更改。無法為優質的道具會忽略此設定。	reject Items: other categories; Item=道具 is used
+d5ca941e09	AllaganMarket/Settings/UndercutComparisonSetting.cs	20	translate	P1	Undercut comparison	undercut=壓價#glossary	壓價比較	
+bc9637fd17	AllaganMarket/Settings/UndercutComparisonSetting.cs	22	translate	P1	When determining if an item is undercut, which results should be compared against? This can be changed individually per item. Items that cannot be HQ will ignore this setting.	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;undercut=壓價#glossary	判斷道具是否被壓價時，要和哪些結果比較？可以針對個別道具更改。無法為優質的道具會忽略此設定。	reject Items: other categories; Item=道具 is used
 dba4187c83	AllaganMarket/Settings/UndercutComparisonSetting.cs	24	preserve	-	1.0.0.1			
 281715922f	AllaganMarket/Settings/UndercutComparisonSetting.cs	33	translate	P1	Any		任意	
 2fe864d735	AllaganMarket/Settings/UndercutComparisonSetting.cs	34	translate	P1	Matches Quality	!Matches=對局數#Addon:9227:0;Quality=品質#Addon:216:0;Quality=初期品質#Addon:1432:0;Quality=加工技能#Addon:13419:0	相同品質	reject Matches: PvP match count, here a verb
@@ -509,7 +509,7 @@ b03adbc897	AllaganMarket/Tables/Columns/TotalColumn.cs	34	translate	P1	The total
 e5c5e2733d	AllaganMarket/Tables/Columns/TotalColumn.cs	36	preserve	-	1.0.0			
 9903468bd9	AllaganMarket/Tables/Columns/UndercutByColumn.cs	21	preserve	-	UndercutBy			
 27334c4ac3	AllaganMarket/Tables/Columns/UndercutByColumn.cs	23	internal-id	-	Undercut by			column Name: filter ImGui ID and CSV export header
-013ff15aa6	AllaganMarket/Tables/Columns/UndercutByColumn.cs	35	translate	P1	How much the item was undercut by.		道具被削價的金額。	
+013ff15aa6	AllaganMarket/Tables/Columns/UndercutByColumn.cs	35	translate	P1	How much the item was undercut by.	undercut=壓價#glossary	道具被壓價的金額。	
 18c76c9cb2	AllaganMarket/Tables/Columns/UndercutByColumn.cs	37	preserve	-	1.0.0			
 b6a25cbabb	AllaganMarket/Tables/Columns/UnitPriceColumn.cs	18	preserve	-	UnitPrice			
 e8d753b23b	AllaganMarket/Tables/Columns/UnitPriceColumn.cs	20	internal-id	-	Unit Price			column Name: filter ImGui ID and CSV export header
@@ -517,7 +517,7 @@ eb123ec776	AllaganMarket/Tables/Columns/UnitPriceColumn.cs	32	translate	P1	The u
 1e542b907e	AllaganMarket/Tables/Columns/UnitPriceColumn.cs	34	preserve	-	1.0.0			
 82e28a4395	AllaganMarket/Tables/Columns/UpdatedAtColumn.cs	24	preserve	-	UpdatedAt			
 2cd5096559	AllaganMarket/Tables/Columns/UpdatedAtColumn.cs	26	internal-id	-	Updated At	Updated=更新#Addon:11189:0		column Name: filter ImGui ID and CSV export header
-8a19409291	AllaganMarket/Tables/Columns/UpdatedAtColumn.cs	39	translate	P1	When the item was last updated by either confirming the item is not undercut or by adjusting the price to be the lowest.	!the Price=死亡誘惑#Action:10278:0	道具最後一次更新的時間：確認道具未被削價，或將價格調整為最低價。	reject the Price: item name 死亡誘惑
+8a19409291	AllaganMarket/Tables/Columns/UpdatedAtColumn.cs	39	translate	P1	When the item was last updated by either confirming the item is not undercut or by adjusting the price to be the lowest.	!the Price=死亡誘惑#Action:10278:0;undercut=壓價#glossary	道具最後一次更新的時間：確認道具未被壓價，或將價格調整為最低價。	reject the Price: item name 死亡誘惑
 950b0b5b3a	AllaganMarket/Tables/Columns/UpdatedAtColumn.cs	41	preserve	-	1.0.0			
 21177e9b81	AllaganMarket/Tables/Columns/WorldColumn.cs	19	internal-id	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		
 bfea941906	AllaganMarket/Tables/Columns/WorldColumn.cs	21	internal-id	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		column Name: filter ImGui ID and CSV export header
@@ -688,7 +688,7 @@ e51af6340a	AllaganMarket/Windows/MainWindow.cs	976	internal-id	-	icon_{0}
 99cd081272	AllaganMarket/Windows/MainWindow.cs	1058	translate	P1	Unknown Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	未知角色	
 667a520192	AllaganMarket/Windows/MainWindow.cs	1070	internal-id	-	icon_{0}			
 0e22d5b909	AllaganMarket/Windows/MainWindow.cs	1088	internal-id	-	info_{0}			
-e0e92a08b5	AllaganMarket/Windows/MainWindow.cs	1107	translate	P1	You have been undercut on this item by {0} {1}	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	這件道具被削價了 {0} {1}	reject You: emote target text, not the pronoun
+e0e92a08b5	AllaganMarket/Windows/MainWindow.cs	1107	translate	P1	You have been undercut on this item by {0} {1}	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;undercut=壓價#glossary	這件道具被壓價了 {0} {1}	reject You: emote target text, not the pronoun
 81290bbbcd	AllaganMarket/Windows/MainWindow.cs	1114	translate	P1	{0} at {1} ({2})		{0} 個，單價 {1}（{2}）	
 ffbc70d99b	AllaganMarket/Windows/MainWindow.cs	1114	preserve	-	C			
 fc748d9e29	AllaganMarket/Windows/MainWindow.cs	1114	preserve	-	C			
@@ -743,11 +743,11 @@ ff5bdb83f3	AllaganMarket/Windows/RetainerListOverlayWindow.cs	169	translate	P1	T
 18585dc6c1	AllaganMarket/Windows/RetainerListOverlayWindow.cs	186	internal-id	-	RetainerList			
 2c9e4968a6	AllaganMarket/Windows/RetainerListOverlayWindow.cs	188	translate	P1	Name		名稱	
 f836f5c31b	AllaganMarket/Windows/RetainerListOverlayWindow.cs	189	translate	P1	Selling		出售中	
-783f9f51a8	AllaganMarket/Windows/RetainerListOverlayWindow.cs	190	translate	P1	Undercut		削價	
+783f9f51a8	AllaganMarket/Windows/RetainerListOverlayWindow.cs	190	translate	P1	Undercut	undercut=壓價#glossary	壓價	
 47b6e9182a	AllaganMarket/Windows/RetainerListOverlayWindow.cs	191	translate	P1	Last Update		上次更新	
 b27b6d9fd8	AllaganMarket/Windows/RetainerListOverlayWindow.cs	194	translate	P1	Name		名稱	
 c6ad4c5fc6	AllaganMarket/Windows/RetainerListOverlayWindow.cs	196	translate	P1	Selling		出售中	
-455c60bf37	AllaganMarket/Windows/RetainerListOverlayWindow.cs	198	translate	P1	Undercut?		被削價？	
+455c60bf37	AllaganMarket/Windows/RetainerListOverlayWindow.cs	198	translate	P1	Undercut?	undercut=壓價#glossary	被壓價？	
 b2854fbc95	AllaganMarket/Windows/RetainerListOverlayWindow.cs	200	translate	P1	Stale Pricing?		價格過時？	
 d204fdf646	AllaganMarket/Windows/RetainerListOverlayWindow.cs	234	translate	P1	Yes		是	
 d19b96817d	AllaganMarket/Windows/RetainerListOverlayWindow.cs	234	translate	P1	No		否	
@@ -769,12 +769,12 @@ b9b51cd7d2	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	162	translate	
 112a7e2122	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	205	translate	P1	Name		名稱	
 aada7fd1b4	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	206	translate	P1	Slot		欄位	
 909b6650c8	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	207	translate	P1	Rec. Price		建議價	
-2a65cb9ce2	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	208	translate	P1	Undercut		削價	
+2a65cb9ce2	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	208	translate	P1	Undercut	undercut=壓價#glossary	壓價	
 7532808eaa	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	209	translate	P1	Stale Pricing?		價格過時？	
 2b1083a629	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	212	translate	P1	Name		名稱	
 0cab8f4264	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	214	translate	P1	Slot		欄位	
 f11a85cc3c	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	216	translate	P1	Rec. Price		建議價	
-e946be6af7	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	218	translate	P1	Undercut?		被削價？	
+e946be6af7	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	218	translate	P1	Undercut?	undercut=壓價#glossary	被壓價？	
 90411b1218	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	220	translate	P1	Stale Pricing?		價格過時？	
 80c5c3d43b	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	234	translate	P1	No Data	No Data=無數據#Lobby:868:3	無數據	
 b60e8546dc	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	247	translate	P1	Empty		空	
@@ -803,7 +803,7 @@ c715346c13	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	224	translate	P1	N
 b1509b31bb	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	233	preserve	-	{0}			
 23adf669cc	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	237	translate	P1	Copy to Game		複製到遊戲	
 6a16046497	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	241	preserve	-	RetainerSell			
-ded4cf57d5	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	258	translate	P1	As you have undercut fallback on, the undercut was calculated based off the lowest NQ item.	NQ=普通#Addon:1434:0	由於你開啟了削價後備，削價是依最低的普通道具計算。	
+ded4cf57d5	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	258	translate	P1	As you have undercut fallback on, the undercut was calculated based off the lowest NQ item.	NQ=普通#Addon:1434:0;undercut=壓價#glossary	由於你開啟了壓價後備，壓價是依最低的普通道具計算。	
 56c96254d4	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	264	translate	P1	Updated At: 	Updated=更新#Addon:11189:0	更新時間：	
 da72e03b04	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	266	preserve	-	{0}			
 d208a196e6	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	266	translate	P1	No Data	No Data=無數據#Lobby:868:3	無數據	
