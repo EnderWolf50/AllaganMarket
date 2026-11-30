@@ -1,8 +1,8 @@
 {
     "Author": "Critical_Impact",
     "Name": "Allagan Market",
-    "Punchline": "Get your retainer sales organized, track active sales, historical sales and undercutting!",
-    "Description": "Allagan Market's primary purpose is to provide a list of all retainer listings/sales across all characters.\n\nIt'll do it's best to track your sales but it works best when it's always on!",
+    "Punchline": "整理你的僱員出售品，追蹤出售中的商品、出售記錄與削價！",
+    "Description": "Allagan Market 的主要用途是列出所有角色的僱員上架商品與出售品。\n\n它會盡力追蹤你的出售狀況，但保持常駐開啟時效果最好！",
     "ApplicableVersion": "any",
     "Tags": [
         "market",

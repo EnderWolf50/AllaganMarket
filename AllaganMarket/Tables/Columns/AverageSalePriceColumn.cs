@@ -19,7 +19,7 @@ public class AverageSalePriceColumn(NumberFormatInfo gilFormat, ImGuiService imG
 
     public override string Name { get; set; } = "Avg. Sale Price";
 
-    public override string HelpText { get; set; } = "The average sale price of this item.";
+    public override string HelpText { get; set; } = Loc.T("The average sale price of this item.");
 
     public override string Version { get; } = "1.0.0";
 

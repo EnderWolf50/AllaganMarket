@@ -31,13 +31,13 @@ public class MarketCacheDebuggerPane : IDebugPane
     public void Draw()
     {
         // --- Search bar row ---
-        ImGui.Text("Filters:");
+        ImGui.Text(Loc.T("Filters:"));
         ImGui.SameLine();
         ImGui.InputText("ItemId", ref this.searchItemId, 32);
         ImGui.SameLine();
         ImGui.InputText("WorldId", ref this.searchWorldId, 32);
         ImGui.SameLine();
-        ImGui.InputText("Type", ref this.searchType, 32);
+        ImGui.InputText(Loc.T("Type"), ref this.searchType, 32);
         ImGui.SameLine();
         ImGui.InputText("UnitCost", ref this.searchUnitCost, 32);
         ImGui.SameLine();
@@ -56,7 +56,7 @@ public class MarketCacheDebuggerPane : IDebugPane
             ImGui.TableSetupColumn("ItemId");
             ImGui.TableSetupColumn("IsHq");
             ImGui.TableSetupColumn("WorldId");
-            ImGui.TableSetupColumn("Type");
+            ImGui.TableSetupColumn(Loc.T("Type"));
             ImGui.TableSetupColumn("LastUpdated");
             ImGui.TableSetupColumn("UnitCost");
             ImGui.TableSetupColumn("OwnPrice");
@@ -76,7 +76,7 @@ public class MarketCacheDebuggerPane : IDebugPane
                     ImGui.Text(row.ItemId.ToString(CultureInfo.InvariantCulture));
 
                     ImGui.TableNextColumn();
-                    ImGui.Text(row.IsHq ? "HQ" : "NQ");
+                    ImGui.Text(row.IsHq ? Loc.T("HQ") : Loc.T("NQ"));
 
                     ImGui.TableNextColumn();
                     ImGui.Text(row.WorldId.ToString(CultureInfo.InvariantCulture));

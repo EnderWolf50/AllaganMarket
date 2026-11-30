@@ -27,7 +27,7 @@ public class QuantityColumn(ImGuiService imGuiService, StringColumnFilter string
 
     public override string EmptyText { get; set; } = string.Empty;
 
-    public override string HelpText { get; set; } = "The quantity of item being sold.";
+    public override string HelpText { get; set; } = Loc.T("The quantity of item being sold.");
 
     public override string Version => "1.0.0";
 

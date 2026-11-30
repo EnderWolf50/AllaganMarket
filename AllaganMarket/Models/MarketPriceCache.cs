@@ -44,7 +44,7 @@ public class MarketPriceCache : ICsv
         switch (this.Type)
         {
             case MarketPriceCacheType.Game:
-                return "In-Game";
+                return Loc.T("In-Game");
                 break;
             case MarketPriceCacheType.UniversalisWS:
                 return "Universalis";
@@ -53,11 +53,11 @@ public class MarketPriceCache : ICsv
                 return "Universalis";
                 break;
             case MarketPriceCacheType.Override:
-                return "Forced Update";
+                return Loc.T("Forced Update");
                 break;
         }
 
-        return "Unknown";
+        return Loc.T("Unknown");
     }
 
     public static string[] GetHeaders()

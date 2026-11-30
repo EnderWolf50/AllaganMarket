@@ -18,7 +18,7 @@ public class IsHQColumn(ImGuiService imGuiService)
 
     public override int Width { get; set; } = 70;
 
-    public override string HelpText { get; set; } = "Is the item high quality?";
+    public override string HelpText { get; set; } = Loc.T("Is the item high quality?");
 
     public override string Version => "1.0.0";
 

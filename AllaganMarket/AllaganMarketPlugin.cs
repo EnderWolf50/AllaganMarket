@@ -48,7 +48,7 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace AllaganMarket;
 
-public class AllaganMarketPlugin : HostedPlugin
+public class AllaganMarketPlugin : HostedPlugin, IDisposable
 {
     private readonly IGameGui gameGui;
 
@@ -87,6 +87,7 @@ public class AllaganMarketPlugin : HostedPlugin
             gameGui,
             condition)
     {
+        Loc.Init(pluginInterface);
         this.gameGui = gameGui;
         this.CreateHost();
         this.Start();
@@ -115,6 +116,12 @@ public class AllaganMarketPlugin : HostedPlugin
         typeof(DtrService),
         typeof(HighlightingService),
     };
+
+    public new void Dispose()
+    {
+        base.Dispose();
+        Loc.Dispose();
+    }
 
     public List<Type> GetHostedServices()
     {

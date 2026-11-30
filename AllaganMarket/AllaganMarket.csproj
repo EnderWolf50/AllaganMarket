@@ -41,6 +41,9 @@
     <AdditionalFiles Include="stylecop.json" />
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="Localization\zh-TW.json" />
+  </ItemGroup>
+  <ItemGroup>
     <Content Include="CHANGELOG.md" />
   </ItemGroup>
 </Project>

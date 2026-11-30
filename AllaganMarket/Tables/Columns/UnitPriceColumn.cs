@@ -29,7 +29,7 @@ public class UnitPriceColumn(NumberFormatInfo gilFormat, ImGuiService imGuiServi
 
     public override string EmptyText { get; set; } = string.Empty;
 
-    public override string HelpText { get; set; } = "The unit price of the item being sold.";
+    public override string HelpText { get; set; } = Loc.T("The unit price of the item being sold.");
 
     public override string Version { get; } = "1.0.0";
 

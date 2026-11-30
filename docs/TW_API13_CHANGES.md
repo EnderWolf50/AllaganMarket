@@ -13,7 +13,7 @@
 
 ## Changes
 
-None. The branch is the upstream base unchanged. It carries no localization, signature, or behavior changes; only `AGENTS.md` and `docs/TW_API13_CHANGES.md` sit on top of the base.
+- Traditional Chinese (Taiwan) interface localization: added `AllaganMarket/Loc.cs`, embedded `AllaganMarket/Localization/zh-TW.json` (254 catalog entries) in `AllaganMarket/AllaganMarket.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped the player-facing strings of the windows, overlays, menus, settings, features, column help texts, chat and server info bar notifications and command help in `Loc.T`/`Loc.F` (active only while Dalamud's `UiLanguage` is `tw`, English otherwise). `AllaganMarketPlugin` calls `Loc.Init` in its constructor and re-implements `IDisposable` (`public new void Dispose()`, since `HostedPlugin.Dispose` is not virtual) to call `Loc.Dispose`. Hard-coded `Punchline` and `Description` in `AllaganMarket/AllaganMarket.json`. Left in English on purpose: the plugin and window names, table column names (AllaganLib uses a column's `Name` as its filter ImGui ID and as the CSV export header, `RenderTable.cs:145` in AllaganLib 1.3.7), table cell values (`true`/`false`, `N/A`, `HQ`/`NQ`), CSV headers, the English time units the search parser reads (`Extensions/StringExtensions.cs`), and every string drawn by AllaganLib itself.
 
 ## Build and package
 
@@ -50,6 +50,7 @@ Offline mechanical checks verified against the Taiwan 7.3 client installation (`
 
 Pending in the Taiwan client:
 
+- With Dalamud language set to `tw`, open `/allaganmarket`, `/amconfig`, the configuration wizard and the three retainer overlays, trigger an undercut and a sale chat message and the server info bar entry, and verify they show Traditional Chinese; then switch Dalamud to English and verify they revert to English.
 - Load and reload AllaganMarket, verify `/allaganmarket`, `/amarket`, `/amconfig`, DTR bar entry, title menu button, and first-run wizard.
 - Open retainers and market board listings to verify all three hooked packet handlers (`ContainerInfoDetour`, `ItemMarketBoardInfoDetour`, `ItemRequestStartPacketDetour`) and wire packet layouts (`GameInterop/ContainerInfo.cs`, `GameInterop/RetainerMarketItemPrice.cs`, `GameInterop/MarketBoardItemRequest.cs`).
 - Add, update, and remove a retainer market listing to verify custom fixed offsets in `AllaganMarket/Agents/AgentRetainer.cs` (`Size = 0x4B84`, `SelectedSlot` `+0x5C`, `CurrentPrice` `+0x4B7C`, `AdjustingPrice` `+0x4B80`) and `RetainerMarketService.RetainerItemCommandDetour`.

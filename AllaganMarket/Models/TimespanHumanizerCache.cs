@@ -22,7 +22,7 @@ public class TimeSpanHumanizerCache
     {
         if (timeSpan.Days == 0 && timeSpan.Hours == 0 && timeSpan.Minutes == 0)
         {
-            return "Just Now";
+            return Loc.T("Just Now");
         }
 
         var roundedTimeSpan = new TimeSpan(timeSpan.Days, timeSpan.Hours, timeSpan.Minutes, 0);
