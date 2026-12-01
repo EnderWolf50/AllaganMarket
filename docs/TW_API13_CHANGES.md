@@ -13,6 +13,7 @@
 
 ## Changes
 
+- Localize sales table headers through RenderName and the settings sidebar through the existing category formatter. AllaganLib.Interface 1.3.7 uses RenderName in both drawing and its CSV export. Sales exports use the existing CSV writer with each column’s English Name and current filtered or unfiltered rows.
 - Traditional Chinese (Taiwan) interface localization: added `AllaganMarket/Loc.cs`, embedded `AllaganMarket/Localization/zh-TW.json` (254 catalog entries) in `AllaganMarket/AllaganMarket.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped the player-facing strings of the windows, overlays, menus, settings, features, column help texts, chat and server info bar notifications and command help in `Loc.T`/`Loc.F` (active only while Dalamud's `UiLanguage` is `tw`, English otherwise). `AllaganMarketPlugin` calls `Loc.Init` in its constructor and re-implements `IDisposable` (`public new void Dispose()`, since `HostedPlugin.Dispose` is not virtual) to call `Loc.Dispose`. Hard-coded `Punchline` and `Description` in `AllaganMarket/AllaganMarket.json`. Left in English on purpose: the plugin and window names, table column names (AllaganLib uses a column's `Name` as its filter ImGui ID and as the CSV export header, `RenderTable.cs:145` in AllaganLib 1.3.7), table cell values (`true`/`false`, `N/A`, `HQ`/`NQ`), CSV headers, the English time units the search parser reads (`Extensions/StringExtensions.cs`), and every string drawn by AllaganLib itself.
 
 ## Build and package
@@ -56,6 +57,8 @@ Pending in the Taiwan client:
 - Add, update, and remove a retainer market listing to verify custom fixed offsets in `AllaganMarket/Agents/AgentRetainer.cs` (`Size = 0x4B84`, `SelectedSlot` `+0x5C`, `CurrentPrice` `+0x4B7C`, `AdjustingPrice` `+0x4B80`) and `RetainerMarketService.RetainerItemCommandDetour`.
 - Verify `RetainerList`, `RetainerSellList`, and `RetainerSell` overlays, highlighting (`HighlightingService` component/text node IDs `27`/`11` and `11`/`3`), "Copy to Game" price fill (`AddonRetainerSell->AskingPrice->SetValue`), and `AtkOrderService` (`RetainerSellList` `AtkValues` index 15, stride 13).
 - Verify local market-board price caching and undercut/sale chat notifications, and observe whether Universalis API/websocket queries return data or degrade cleanly for Taiwan world IDs.
+
+- Pending in game: In tw, check the settings sidebar and the current sales, sale history and sale summary headers, including 是否為優質？. Export filtered and unfiltered CSVs and check the English headers. Switch to English and reload to verify the original header and category wording.
 
 ## Rebase policy
 

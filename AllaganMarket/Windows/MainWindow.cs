@@ -292,12 +292,7 @@ public class MainWindow : ExtendedWindow
                         {
                             if (success)
                             {
-                                this.saleItemTable.SaveToCsv(
-                                    this.saleItemSearchConfiguration,
-                                    new RenderTableCsvExportOptions()
-                                    {
-                                        ExportPath = fileName, IncludeHeaders = true,
-                                    });
+                                this.SaveSalesCsv(this.saleItemTable, this.saleItemSearchConfiguration, fileName, false);
                             }
                         });
                 }
@@ -313,12 +308,7 @@ public class MainWindow : ExtendedWindow
                         {
                             if (success)
                             {
-                                this.saleItemTable.SaveToCsv(
-                                    this.saleItemSearchConfiguration,
-                                    new RenderTableCsvExportOptions()
-                                    {
-                                        ExportPath = fileName, IncludeHeaders = true, UseFiltering = true,
-                                    });
+                                this.SaveSalesCsv(this.saleItemTable, this.saleItemSearchConfiguration, fileName, true);
                             }
                         });
                 }
@@ -336,12 +326,7 @@ public class MainWindow : ExtendedWindow
                         {
                             if (success)
                             {
-                                this.soldItemTable.SaveToCsv(
-                                    this.soldItemSearchConfiguration,
-                                    new RenderTableCsvExportOptions()
-                                    {
-                                        ExportPath = fileName, IncludeHeaders = true,
-                                    });
+                                this.SaveSalesCsv(this.soldItemTable, this.soldItemSearchConfiguration, fileName, false);
                             }
                         });
                 }
@@ -357,12 +342,7 @@ public class MainWindow : ExtendedWindow
                         {
                             if (success)
                             {
-                                this.soldItemTable.SaveToCsv(
-                                    this.soldItemSearchConfiguration,
-                                    new RenderTableCsvExportOptions()
-                                    {
-                                        ExportPath = fileName, IncludeHeaders = true, UseFiltering = true,
-                                    });
+                                this.SaveSalesCsv(this.soldItemTable, this.soldItemSearchConfiguration, fileName, true);
                             }
                         });
                 }
@@ -380,12 +360,7 @@ public class MainWindow : ExtendedWindow
                         {
                             if (success)
                             {
-                                this.saleSummaryTable.SaveToCsv(
-                                    this.saleSummarySearchConfiguration,
-                                    new RenderTableCsvExportOptions()
-                                    {
-                                        ExportPath = fileName, IncludeHeaders = true,
-                                    });
+                                this.SaveSalesCsv(this.saleSummaryTable, this.saleSummarySearchConfiguration, fileName, false);
                             }
                         });
                 }
@@ -401,12 +376,7 @@ public class MainWindow : ExtendedWindow
                         {
                             if (success)
                             {
-                                this.saleSummaryTable.SaveToCsv(
-                                    this.saleSummarySearchConfiguration,
-                                    new RenderTableCsvExportOptions()
-                                    {
-                                        ExportPath = fileName, IncludeHeaders = true, UseFiltering = true,
-                                    });
+                                this.SaveSalesCsv(this.saleSummaryTable, this.saleSummarySearchConfiguration, fileName, true);
                             }
                         });
                 }
@@ -580,6 +550,24 @@ public class MainWindow : ExtendedWindow
         {
             ImGui.CloseCurrentPopup();
         }
+    }
+
+    private void SaveSalesCsv(
+        RenderTable<SearchResultConfiguration, SearchResult, MessageBase> table,
+        SearchResultConfiguration configuration,
+        string path,
+        bool useFiltering)
+    {
+        var items = useFiltering ? table.GetFilteredItems(configuration) : table.GetItems();
+        var columns = table.Columns.Where(column => !column.IsHidden).ToList();
+        var rows = new List<List<string>> { columns.Select(column => column.Name).ToList() };
+
+        foreach (var item in items)
+        {
+            rows.Add(columns.Select(column => column.CsvExport(item)).ToList());
+        }
+
+        this.csvLoaderService.ToCsv(rows, path);
     }
 
     private void DrawCharacterSideBar()

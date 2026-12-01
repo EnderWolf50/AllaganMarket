@@ -455,9 +455,11 @@ bcbb4ec8da	AllaganMarket/Settings/ViewModeSetting.cs	15	translate	P1	Sales/Sold 
 3eb46ac333	AllaganMarket/Tables/Columns/AverageSalePriceColumn.cs	20	internal-id	-	Avg. Sale Price			column Name: filter ImGui ID and CSV export header (AllaganLib RenderTable.cs:145)
 4df1b8f804	AllaganMarket/Tables/Columns/AverageSalePriceColumn.cs	22	translate	P1	The average sale price of this item.		此道具的平均售價。	
 a6f6ec8e33	AllaganMarket/Tables/Columns/AverageSalePriceColumn.cs	24	preserve	-	1.0.0			
+a42bcdb9ba	AllaganMarket/Tables/Columns/AverageSalePriceColumn.cs	26	translate	P1	Avg. Sale Price		平均成交價	
 b7f402576a	AllaganMarket/Tables/Columns/GilColumn.cs	29	preserve	-	C			
 8e1361ac58	AllaganMarket/Tables/Columns/IsHQColumn.cs	13	preserve	-	IsHQ			
 e59112ce8d	AllaganMarket/Tables/Columns/IsHQColumn.cs	15	internal-id	-	Is HQ?	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0		column Name: filter ImGui ID and CSV export header
+4ee5c75d9e	AllaganMarket/Tables/Columns/IsHQColumn.cs	17	translate	P1	Is HQ?	HQ=優質#Addon:493:0	是否為優質？	
 453399b0ba	AllaganMarket/Tables/Columns/IsHQColumn.cs	21	translate	P1	Is the item high quality?		道具是否為優質？	
 9b75786ad3	AllaganMarket/Tables/Columns/IsHQColumn.cs	23	preserve	-	1.0.0			
 2b9487dd3a	AllaganMarket/Tables/Columns/IsHQColumn.cs	29	external-schema	-	true			cell value, filtered and exported
@@ -471,14 +473,17 @@ e59112ce8d	AllaganMarket/Tables/Columns/IsHQColumn.cs	15	internal-id	-	Is HQ?	HQ
 41aff88177	AllaganMarket/Tables/Columns/IsHQColumn.cs	49	external-schema	-	N/A			
 3fb501cbdb	AllaganMarket/Tables/Columns/ItemIconColumn.cs	30	internal-id	-	Icon			
 91021a6e47	AllaganMarket/Tables/Columns/ItemIconColumn.cs	32	internal-id	-	Icon			column Name: filter ImGui ID and CSV export header
+2d4a52136f	AllaganMarket/Tables/Columns/ItemIconColumn.cs	34	translate	P1	Icon		圖示	
 174ebdf7d6	AllaganMarket/Tables/Columns/ItemIconColumn.cs	51	translate	P1	The icon of the item		道具的圖示	
 5e87b3605f	AllaganMarket/Tables/Columns/ItemIconColumn.cs	53	preserve	-	1.0.0.2			
 2b67b0fcf3	AllaganMarket/Tables/Columns/ListedAtColumn.cs	19	preserve	-	ListedAt			
 a6cd29fcc7	AllaganMarket/Tables/Columns/ListedAtColumn.cs	21	internal-id	-	Listed At			column Name: filter ImGui ID and CSV export header
+97be7a84d5	AllaganMarket/Tables/Columns/ListedAtColumn.cs	23	translate	P1	Listed At		上架時間	
 4fc644a6d5	AllaganMarket/Tables/Columns/ListedAtColumn.cs	34	translate	P1	The date the item was listed on the market.		道具在市場佈告板上架的日期。	
 f99ebc49d4	AllaganMarket/Tables/Columns/ListedAtColumn.cs	36	preserve	-	1.0.0			
 4b531154d8	AllaganMarket/Tables/Columns/NameColumn.cs	32	internal-id	-	Name			
 d5c8279114	AllaganMarket/Tables/Columns/NameColumn.cs	34	internal-id	-	Name			column Name: filter ImGui ID and CSV export header
+52dd29e524	AllaganMarket/Tables/Columns/NameColumn.cs	36	translate	P1	Name	Name=名稱#Addon:6382:0	名稱	
 7f31de73eb	AllaganMarket/Tables/Columns/NameColumn.cs	46	translate	P1	The name of the item		道具的名稱	
 f9a8a9dd4a	AllaganMarket/Tables/Columns/NameColumn.cs	48	preserve	-	1.0.0			
 6d78a8712f	AllaganMarket/Tables/Columns/NameColumn.cs	55	external-schema	-	Unknown Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0		cell value, filtered and exported
@@ -488,39 +493,50 @@ c8f33d9dfe	AllaganMarket/Tables/Columns/NameColumn.cs	100	external-schema	-	NQ	N
 becd1bdad6	AllaganMarket/Tables/Columns/NameColumn.cs	115	external-schema	-	Empty Slot			cell value
 8d7bdf2cd8	AllaganMarket/Tables/Columns/QuantityColumn.cs	16	internal-id	-	quantity			
 cd5815e78d	AllaganMarket/Tables/Columns/QuantityColumn.cs	18	internal-id	-	Quantity	Quantity=購買數#Addon:356:0;Quantity=數量#Addon:1899:0;Quantity=持有數量#Addon:5860:0;Quantity=所持數量#Addon:6748:0;Quantity=回收數量#Addon:9517:0;Quantity=預定製作數#Addon:14302:0		column Name: filter ImGui ID and CSV export header
+f034dbc487	AllaganMarket/Tables/Columns/QuantityColumn.cs	20	translate	P1	Quantity	Quantity=數量#Addon:1899:0	數量	
 7a5e1a7223	AllaganMarket/Tables/Columns/QuantityColumn.cs	30	translate	P1	The quantity of item being sold.		出售中道具的數量。	
 f53dc9d7e0	AllaganMarket/Tables/Columns/QuantityColumn.cs	32	preserve	-	1.0.0			
 bad9140428	AllaganMarket/Tables/Columns/RetainerColumn.cs	21	preserve	-	RetainerName			
 8132caf193	AllaganMarket/Tables/Columns/RetainerColumn.cs	23	internal-id	-	Retainer	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0		column Name: filter ImGui ID and CSV export header
+3ca53fb47c	AllaganMarket/Tables/Columns/RetainerColumn.cs	25	translate	P1	Retainer	Retainer=僱員#Addon:532:0	僱員	
 6db2355779	AllaganMarket/Tables/Columns/RetainerColumn.cs	35	translate	P1	The name of the retainer		僱員的名稱	
 dfd9802730	AllaganMarket/Tables/Columns/RetainerColumn.cs	37	preserve	-	1.0.0			
 168117908a	AllaganMarket/Tables/Columns/RetainerColumn.cs	61	external-schema	-	N/A			cell value
 15afdaf647	AllaganMarket/Tables/Columns/SoldAtColumn.cs	19	preserve	-	SoldAt			
 821be78fa0	AllaganMarket/Tables/Columns/SoldAtColumn.cs	21	internal-id	-	Sold At			column Name: filter ImGui ID and CSV export header
+fbfdae840b	AllaganMarket/Tables/Columns/SoldAtColumn.cs	23	translate	P1	Sold At		售出時間	
 4799814bf5	AllaganMarket/Tables/Columns/SoldAtColumn.cs	34	translate	P1	When the item was sold.		道具售出的時間。	
 5bdbf0646f	AllaganMarket/Tables/Columns/SoldAtColumn.cs	36	preserve	-	1.0.0			
 cd587a14f6	AllaganMarket/Tables/Columns/TaxColumn.cs	20	internal-id	-	Tax			
 d99729c6f2	AllaganMarket/Tables/Columns/TaxColumn.cs	22	internal-id	-	Tax 			column Name: filter ImGui ID and CSV export header
+624a18cba1	AllaganMarket/Tables/Columns/TaxColumn.cs	24	translate	P1	Tax		稅額	
+70f8e17a00	AllaganMarket/Tables/Columns/TaxColumn.cs	24	preserve	-	 			
 6e243eedc4	AllaganMarket/Tables/Columns/TaxColumn.cs	34	translate	P1	The total tax paid on the item		道具支付的稅金總額	glossary: tax=稅金
 f231aabad0	AllaganMarket/Tables/Columns/TaxColumn.cs	36	preserve	-	1.0.0			
 1e74415eff	AllaganMarket/Tables/Columns/TotalColumn.cs	20	internal-id	-	Total			
 81ab56ffab	AllaganMarket/Tables/Columns/TotalColumn.cs	22	internal-id	-	Total 			column Name: filter ImGui ID and CSV export header
+cab54cdbbe	AllaganMarket/Tables/Columns/TotalColumn.cs	24	translate	P1	Total	Total=總計價格#Addon:1953:0	總計價格	
+b3f28020fc	AllaganMarket/Tables/Columns/TotalColumn.cs	24	preserve	-	 			
 b03adbc897	AllaganMarket/Tables/Columns/TotalColumn.cs	34	translate	P1	The total amount of the sale item/sold item		出售中道具／已售出道具的總金額	
 e5c5e2733d	AllaganMarket/Tables/Columns/TotalColumn.cs	36	preserve	-	1.0.0			
 9903468bd9	AllaganMarket/Tables/Columns/UndercutByColumn.cs	21	preserve	-	UndercutBy			
 27334c4ac3	AllaganMarket/Tables/Columns/UndercutByColumn.cs	23	internal-id	-	Undercut by			column Name: filter ImGui ID and CSV export header
+a911a1b34f	AllaganMarket/Tables/Columns/UndercutByColumn.cs	25	translate	P1	Undercut by	undercut=壓價#glossary	壓價差額	
 013ff15aa6	AllaganMarket/Tables/Columns/UndercutByColumn.cs	35	translate	P1	How much the item was undercut by.	undercut=壓價#glossary	道具被壓價的金額。	
 18c76c9cb2	AllaganMarket/Tables/Columns/UndercutByColumn.cs	37	preserve	-	1.0.0			
 b6a25cbabb	AllaganMarket/Tables/Columns/UnitPriceColumn.cs	18	preserve	-	UnitPrice			
 e8d753b23b	AllaganMarket/Tables/Columns/UnitPriceColumn.cs	20	internal-id	-	Unit Price			column Name: filter ImGui ID and CSV export header
+12aeda2dfa	AllaganMarket/Tables/Columns/UnitPriceColumn.cs	22	translate	P1	Unit Price		單價	
 eb123ec776	AllaganMarket/Tables/Columns/UnitPriceColumn.cs	32	translate	P1	The unit price of the item being sold.		出售中道具的單價。	
 1e542b907e	AllaganMarket/Tables/Columns/UnitPriceColumn.cs	34	preserve	-	1.0.0			
 82e28a4395	AllaganMarket/Tables/Columns/UpdatedAtColumn.cs	24	preserve	-	UpdatedAt			
 2cd5096559	AllaganMarket/Tables/Columns/UpdatedAtColumn.cs	26	internal-id	-	Updated At	Updated=更新#Addon:11189:0		column Name: filter ImGui ID and CSV export header
+c1e158ff70	AllaganMarket/Tables/Columns/UpdatedAtColumn.cs	28	translate	P1	Updated At	Updated=更新#Addon:11189:0	更新時間	
 8a19409291	AllaganMarket/Tables/Columns/UpdatedAtColumn.cs	39	translate	P1	When the item was last updated by either confirming the item is not undercut or by adjusting the price to be the lowest.	!the Price=死亡誘惑#Action:10278:0;undercut=壓價#glossary	道具最後一次更新的時間：確認道具未被壓價，或將價格調整為最低價。	reject the Price: item name 死亡誘惑
 950b0b5b3a	AllaganMarket/Tables/Columns/UpdatedAtColumn.cs	41	preserve	-	1.0.0			
 21177e9b81	AllaganMarket/Tables/Columns/WorldColumn.cs	19	internal-id	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		
 bfea941906	AllaganMarket/Tables/Columns/WorldColumn.cs	21	internal-id	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		column Name: filter ImGui ID and CSV export header
+fcc331c254	AllaganMarket/Tables/Columns/WorldColumn.cs	23	translate	P1	World	World=World#Addon:13634:0	World	
 6c2aac5d5d	AllaganMarket/Tables/Columns/WorldColumn.cs	33	translate	P1	The world	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World	
 4a808d5a05	AllaganMarket/Tables/Columns/WorldColumn.cs	35	preserve	-	1.0.0			
 2f9f225037	AllaganMarket/Tables/Columns/WorldColumn.cs	59	external-schema	-	N/A			cell value
@@ -557,6 +573,7 @@ cb45081cf8	AllaganMarket/Windows/ConfigWindow.cs	115	translate	P1	Close		關閉
 d53276853d	AllaganMarket/Windows/ConfigWindow.cs	127	translate	P1	Configure New Features		設定新功能	
 049d00787a	AllaganMarket/Windows/ConfigWindow.cs	134	translate	P1	Reconfigure All Features		重新設定所有功能	
 5e0d114953	AllaganMarket/Windows/ConfigWindow.cs	149	translate	P1	Configuration		設定	
+6658643768	AllaganMarket/Windows/ConfigWindow.cs	154	internal-id	-				
 a8a432c238	AllaganMarket/Windows/MainWindow.cs	111	preserve	-	Allagan Market##AllaganMarkets	Market=市場#Addon:6556:0		plugin name window title
 98d8c068ff	AllaganMarket/Windows/MainWindow.cs	214	translate	P1	File		檔案	
 5d9dc8a812	AllaganMarket/Windows/MainWindow.cs	216	translate	P1	Configuration		設定	
@@ -580,157 +597,157 @@ ef19f6ac6a	AllaganMarket/Windows/MainWindow.cs	287	translate	P1	Select a save lo
 4c34fa953e	AllaganMarket/Windows/MainWindow.cs	288	preserve	-	*.csv			file filter
 f08d72faf5	AllaganMarket/Windows/MainWindow.cs	289	preserve	-	Current Sales.csv			
 7aa2e813f8	AllaganMarket/Windows/MainWindow.cs	290	preserve	-	.csv			
-f692f98169	AllaganMarket/Windows/MainWindow.cs	305	translate	P1	Export Current Sales (Filtered)		匯出目前出售中的商品（已篩選）	
-5cdf2bb923	AllaganMarket/Windows/MainWindow.cs	308	translate	P1	Select a save location		選擇儲存位置	
-a0621fd584	AllaganMarket/Windows/MainWindow.cs	309	preserve	-	*.csv			
-bf1c26cc37	AllaganMarket/Windows/MainWindow.cs	310	preserve	-	Current Sales(Filtered).csv			
-735c8070f4	AllaganMarket/Windows/MainWindow.cs	311	preserve	-	.csv			
-3bc1ae0ca5	AllaganMarket/Windows/MainWindow.cs	328	translate	P1	Export History (CSV)	!History=履歷#Addon:466:0;!History=歷史記錄#Addon:1165:0;!History=顯示履歷#Addon:1961:0;!History=交易履歷#Addon:1970:0;!History=通知#Addon:4515:0;!History=話題記錄#Addon:7155:0;!History=常用列表#Addon:8487:0;!History=列表#Addon:13299:0	匯出出售記錄（CSV）	reject History: other history lists; this is the sale history
-1f276612e7	AllaganMarket/Windows/MainWindow.cs	331	translate	P1	Select a save location		選擇儲存位置	
-edf19d7ec9	AllaganMarket/Windows/MainWindow.cs	332	preserve	-	*.csv			
-ab599644c7	AllaganMarket/Windows/MainWindow.cs	333	preserve	-	Sales History.csv			
-94f42db02b	AllaganMarket/Windows/MainWindow.cs	334	preserve	-	.csv			
-e3b54257d3	AllaganMarket/Windows/MainWindow.cs	349	translate	P1	Export History (Filtered)	!History=履歷#Addon:466:0;!History=歷史記錄#Addon:1165:0;!History=顯示履歷#Addon:1961:0;!History=交易履歷#Addon:1970:0;!History=通知#Addon:4515:0;!History=話題記錄#Addon:7155:0;!History=常用列表#Addon:8487:0;!History=列表#Addon:13299:0	匯出出售記錄（已篩選）	reject History: other history lists; this is the sale history
-29efb316d9	AllaganMarket/Windows/MainWindow.cs	352	translate	P1	Select a save location		選擇儲存位置	
-5c335931d5	AllaganMarket/Windows/MainWindow.cs	353	preserve	-	*.csv			
-efa8601ee4	AllaganMarket/Windows/MainWindow.cs	354	preserve	-	Sales History(Filtered).csv			
-fd97d4200c	AllaganMarket/Windows/MainWindow.cs	355	preserve	-	.csv			
-dcba4e8983	AllaganMarket/Windows/MainWindow.cs	372	translate	P1	Export Sales Summary (CSV)		匯出出售摘要（CSV）	
-c886d93778	AllaganMarket/Windows/MainWindow.cs	375	translate	P1	Select a save location		選擇儲存位置	
-2867645ff9	AllaganMarket/Windows/MainWindow.cs	376	preserve	-	*.csv			
-746bc67068	AllaganMarket/Windows/MainWindow.cs	377	preserve	-	Sales Summary.csv			
-441b2b0551	AllaganMarket/Windows/MainWindow.cs	378	preserve	-	.csv			
-6ec6251bc6	AllaganMarket/Windows/MainWindow.cs	393	translate	P1	Export Sales Summary (Filtered)		匯出出售摘要（已篩選）	
-027f031b1a	AllaganMarket/Windows/MainWindow.cs	396	translate	P1	Select a save location		選擇儲存位置	
-a9a81a7a1f	AllaganMarket/Windows/MainWindow.cs	397	preserve	-	*.csv			
-2f7b81b2dc	AllaganMarket/Windows/MainWindow.cs	398	preserve	-	Sales Summary(Filtered).csv			
-8d6e745569	AllaganMarket/Windows/MainWindow.cs	399	preserve	-	.csv			
-5576247d66	AllaganMarket/Windows/MainWindow.cs	429	preserve	-	?			
-120ba2428b	AllaganMarket/Windows/MainWindow.cs	442	preserve	-	?			
-5fb337f462	AllaganMarket/Windows/MainWindow.cs	449	translate	P1	When searching the following operators can be used to compare: 		搜尋時可使用下列運算子進行比較：	
-b0e2307a02	AllaganMarket/Windows/MainWindow.cs	451	translate	P1	=, for exact comparisons		=，完全相符比較	
-3005508604	AllaganMarket/Windows/MainWindow.cs	452	translate	P1	!, for inequality comparisons		!，不相等比較	
-5638878dea	AllaganMarket/Windows/MainWindow.cs	453	translate	P1	||, search multiple expressions using OR		||，以 OR 搜尋多個運算式	
-e1b7c2e8f1	AllaganMarket/Windows/MainWindow.cs	454	translate	P1	&&, search multiple expressions using AND		&&，以 AND 搜尋多個運算式	
-5bad4f1a4f	AllaganMarket/Windows/MainWindow.cs	461	preserve	-	?			
-10e398c177	AllaganMarket/Windows/MainWindow.cs	468	translate	P1	When searching the following operators can be used to compare: 		搜尋時可使用下列運算子進行比較：	
-d2dd470eae	AllaganMarket/Windows/MainWindow.cs	470	translate	P1	>, >=, <, <=, =, for numeric comparisons		>, >=, <, <=, =，數值比較	
-9b83f09252	AllaganMarket/Windows/MainWindow.cs	471	translate	P1	=, for exact comparisons		=，完全相符比較	
-bd5c1799e9	AllaganMarket/Windows/MainWindow.cs	472	translate	P1	!, for inequality comparisons		!，不相等比較	
-fd1754c3bf	AllaganMarket/Windows/MainWindow.cs	473	translate	P1	||, search multiple expressions using OR		||，以 OR 搜尋多個運算式	
-f451d77b9a	AllaganMarket/Windows/MainWindow.cs	474	translate	P1	&&, search multiple expressions using AND		&&，以 AND 搜尋多個運算式	
-ac8731d280	AllaganMarket/Windows/MainWindow.cs	481	preserve	-	?			
-77019bb2bc	AllaganMarket/Windows/MainWindow.cs	488	translate	P1	When searching the following operators can be used to compare: 		搜尋時可使用下列運算子進行比較：	
-e42600e890	AllaganMarket/Windows/MainWindow.cs	490	translate	P1	2 hours ago, finds all entries 2 hours and greater		2 hours ago，找出所有 2 小時以前的項目	the search parser reads English time units, so the example stays English
-9d63b284a4	AllaganMarket/Windows/MainWindow.cs	491	translate	P1	>, >=, <, <=, =, for date comparisons		>, >=, <, <=, =，日期比較	
-b0127bc44a	AllaganMarket/Windows/MainWindow.cs	492	translate	P1	=, for exact comparisons		=，完全相符比較	
-12adc6ea2b	AllaganMarket/Windows/MainWindow.cs	493	translate	P1	!, for inequality comparisons		!，不相等比較	
-d1e3019408	AllaganMarket/Windows/MainWindow.cs	494	translate	P1	||, search multiple expressions using OR		||，以 OR 搜尋多個運算式	
-7fccd3159d	AllaganMarket/Windows/MainWindow.cs	495	translate	P1	&&, search multiple expressions using AND		&&，以 AND 搜尋多個運算式	
-0f26128e26	AllaganMarket/Windows/MainWindow.cs	537	preserve	-	rc_			
-bfe37d14cb	AllaganMarket/Windows/MainWindow.cs	545	translate	P1	Delete Character	Delete Character=刪除角色#Lobby:20:3	刪除角色	
-2d85a49349	AllaganMarket/Windows/MainWindow.cs	547	translate	P1	Delete Character?	Delete Character=刪除角色#Lobby:20:3	刪除角色？	popup ID prefix; the ##dc_ suffix stays
-6e4dbdc632	AllaganMarket/Windows/MainWindow.cs	557	translate	P1	Delete Character?	Delete Character=刪除角色#Lobby:20:3	刪除角色？	
-eaa1086acf	AllaganMarket/Windows/MainWindow.cs	566	translate	P1	Are you sure you want to delete this character? Any retainers owned by this retainer will also be removed.		確定要刪除這個角色嗎？此角色擁有的所有僱員也會一併移除。	English says owned by this retainer; translated as the owning character it means
-6633226352	AllaganMarket/Windows/MainWindow.cs	567	translate	P1	Confirm		確認	
-82da63c540	AllaganMarket/Windows/MainWindow.cs	579	translate	P1	Cancel		取消	
-6c2e08f639	AllaganMarket/Windows/MainWindow.cs	587	internal-id	-	characters			
-4c8f601121	AllaganMarket/Windows/MainWindow.cs	590	internal-id	-	mainSection			
-906a3926ae	AllaganMarket/Windows/MainWindow.cs	596	translate	P1	No characters found. Please login.		找不到角色。請登入。	
-97138aa1b8	AllaganMarket/Windows/MainWindow.cs	602	translate	P1	No worlds found. Please login.		找不到 World。請登入。	
-39b8282fed	AllaganMarket/Windows/MainWindow.cs	621	translate	P1	Left Click: Select/Unselect	Unselect=解除設定#Addon:1313:0;Unselect=解除選擇#Addon:10091:0	左鍵點擊：選擇／解除選擇	
-de6b4ea214	AllaganMarket/Windows/MainWindow.cs	622	translate	P1	Arrow: Collapse/Uncollapse		箭頭：收合／展開	
-3059784c94	AllaganMarket/Windows/MainWindow.cs	629	preserve	-	world_			
-63961b5f51	AllaganMarket/Windows/MainWindow.cs	662	translate	P1	Left Click: Select/Unselect	Unselect=解除設定#Addon:1313:0;Unselect=解除選擇#Addon:10091:0	左鍵點擊：選擇／解除選擇	
-2ca282d47e	AllaganMarket/Windows/MainWindow.cs	663	translate	P1	Right Click: Menu		右鍵點擊：選單	
-be7ca39fa2	AllaganMarket/Windows/MainWindow.cs	669	internal-id	-	rc_			
-7553ca5df4	AllaganMarket/Windows/MainWindow.cs	729	translate	P1	Class: {0}	Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0	職業：{0}	
-a5dbbfc495	AllaganMarket/Windows/MainWindow.cs	729	translate	P1	Unknown Class	Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0	未知職業	
-081830a231	AllaganMarket/Windows/MainWindow.cs	730	translate	P1	Level: {0}		等級：{0}	
-b69ad505d7	AllaganMarket/Windows/MainWindow.cs	731	translate	P1	Left Click: Select/Unselect	Unselect=解除設定#Addon:1313:0;Unselect=解除選擇#Addon:10091:0	左鍵點擊：選擇／解除選擇	
-0fc50fde0f	AllaganMarket/Windows/MainWindow.cs	732	translate	P1	Right Click: Menu		右鍵點擊：選單	
-0b5160eff8	AllaganMarket/Windows/MainWindow.cs	738	internal-id	-	rc_			
-9d9dc8e753	AllaganMarket/Windows/MainWindow.cs	758	internal-id	-	bottomBar			
-57c182fb68	AllaganMarket/Windows/MainWindow.cs	772	internal-id	-	saleItems			
-9faee92c17	AllaganMarket/Windows/MainWindow.cs	776	internal-id	-	mainSection			
-2fde9176a9	AllaganMarket/Windows/MainWindow.cs	780	internal-id	-	mainTabs			
-c192816aa2	AllaganMarket/Windows/MainWindow.cs	783	translate	P1	Currently Selling		出售中	
-660ea6b90b	AllaganMarket/Windows/MainWindow.cs	787	translate	P1	These are the items you currently have for sale.	For Sale=出售#Addon:946:0;For Sale=土地購買#Addon:6365:0	這些是你目前出售中的道具。	
-1ca2db340b	AllaganMarket/Windows/MainWindow.cs	794	translate	P1	Sale History	Sale History=出售記錄#Addon:4810:0	出售記錄	
-35affe93d3	AllaganMarket/Windows/MainWindow.cs	798	translate	P1	These are the items that you have sold.		這些是你已售出的道具。	
-bc292ec441	AllaganMarket/Windows/MainWindow.cs	805	translate	P1	Sale Summary		出售摘要	
-7c692fd636	AllaganMarket/Windows/MainWindow.cs	810	translate	P1	Provides a groupable list of items you have sold over a given period.		提供指定期間內已售出道具的可分組列表。	
-5cbab630e8	AllaganMarket/Windows/MainWindow.cs	820	internal-id	-	bottomBar			
-aed45a43e7	AllaganMarket/Windows/MainWindow.cs	828	translate	P1	It looks like you opened your retainer before this plugin loaded. Please go back to the retainer list and reopen the retainer. The only time this happens is when the plugin is updated or you have just installed the plugin.	plugin=插件#glossary	你似乎在此插件載入前就開啟了僱員介面。請回到僱員列表，重新開啟該僱員的介面。只有在插件更新或剛安裝插件時才會發生這種情況。	
-24c4fadc9c	AllaganMarket/Windows/MainWindow.cs	836	translate	P1	{0} items for sale on {1} worth {2}	!Items for Sale=商品列表#Addon:6955:0;!Items for Sale=市場#Addon:12586:0	{1} 上有 {0} 件出售中道具，價值 {2}	reject Items for Sale: market UI label; here a count of listed items
-b3d8ba6215	AllaganMarket/Windows/MainWindow.cs	836	preserve	-	C			
-eae043ab57	AllaganMarket/Windows/MainWindow.cs	842	translate	P1	{0} items sold on {1} worth {2}		{1} 上已售出 {0} 件道具，價值 {2}	
-d6a6a9ae22	AllaganMarket/Windows/MainWindow.cs	842	preserve	-	C			
-0b091ae8b2	AllaganMarket/Windows/MainWindow.cs	850	translate	P1	{0} has {1} stored.		{0} 存有 {1}。	
-930fdf1fa4	AllaganMarket/Windows/MainWindow.cs	850	preserve	-	C			
-a585c7c2a1	AllaganMarket/Windows/MainWindow.cs	858	internal-id	-	filterMenu			
-703716ce58	AllaganMarket/Windows/MainWindow.cs	861	internal-id	-	searchMain			
-5d14d4ef58	AllaganMarket/Windows/MainWindow.cs	881	internal-id	-	bottomBar			
-3c3595a9e7	AllaganMarket/Windows/MainWindow.cs	893	translate	P1	Clear search		清除搜尋	
-687b7c2a32	AllaganMarket/Windows/MainWindow.cs	908	internal-id	-	currentlySelling			
-fa5fc6480f	AllaganMarket/Windows/MainWindow.cs	951	translate	P1	No sales tracked yet, please visit a retainer to perform an initial scan on their sales.		尚未追蹤任何販售資料。請與僱員互動，首次掃描該僱員的販售資料。	
-fc3e046444	AllaganMarket/Windows/MainWindow.cs	968	internal-id	-	item_{0}			
-e51af6340a	AllaganMarket/Windows/MainWindow.cs	976	internal-id	-	icon_{0}			
-17ade6e6cb	AllaganMarket/Windows/MainWindow.cs	992	internal-id	-	info_{0}			
-25115a2751	AllaganMarket/Windows/MainWindow.cs	1001	translate	P1	{0} at {1} ({2})		{0} 個，單價 {1}（{2}）	
-610f7b8b4b	AllaganMarket/Windows/MainWindow.cs	1001	preserve	-	C			
-12db0f1a54	AllaganMarket/Windows/MainWindow.cs	1001	preserve	-	C			
-102cf9915f	AllaganMarket/Windows/MainWindow.cs	1002	translate	P1	Sold on {0}		售出於 {0}	
-34e0cd15d6	AllaganMarket/Windows/MainWindow.cs	1009	internal-id	-	RightClick			
-53f6e4e7bc	AllaganMarket/Windows/MainWindow.cs	1012	preserve	-	RightClick			
-8c25208d7e	AllaganMarket/Windows/MainWindow.cs	1040	internal-id	-	item_{0}			
-1145b10817	AllaganMarket/Windows/MainWindow.cs	1050	translate	P1	Empty Slot		空格	
-99cd081272	AllaganMarket/Windows/MainWindow.cs	1058	translate	P1	Unknown Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	未知角色	
-667a520192	AllaganMarket/Windows/MainWindow.cs	1070	internal-id	-	icon_{0}			
-0e22d5b909	AllaganMarket/Windows/MainWindow.cs	1088	internal-id	-	info_{0}			
-e0e92a08b5	AllaganMarket/Windows/MainWindow.cs	1107	translate	P1	You have been undercut on this item by {0} {1}	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;undercut=壓價#glossary	這件道具被壓價了，價差為 {0} {1}	reject You: emote target text, not the pronoun
-81290bbbcd	AllaganMarket/Windows/MainWindow.cs	1114	translate	P1	{0} at {1} ({2})		{0} 個，單價 {1}（{2}）	
-ffbc70d99b	AllaganMarket/Windows/MainWindow.cs	1114	preserve	-	C			
-fc748d9e29	AllaganMarket/Windows/MainWindow.cs	1114	preserve	-	C			
-3717f27af2	AllaganMarket/Windows/MainWindow.cs	1115	translate	P1	Listed: {0}		上架：{0}	
-e324fef54d	AllaganMarket/Windows/MainWindow.cs	1124	translate	P1	Updated: {0}	Updated=更新#Addon:11189:0	更新：{0}	
-8aa3b63055	AllaganMarket/Windows/MainWindow.cs	1136	preserve	-	{0}			
-9943d46072	AllaganMarket/Windows/MainWindow.cs	1137	preserve	-	{0}			
-01cbc0af5f	AllaganMarket/Windows/MainWindow.cs	1137	translate	P1	Unknown		未知	
-15e9ffb1e1	AllaganMarket/Windows/MainWindow.cs	1138	preserve	-	{0}			
-74826d8d86	AllaganMarket/Windows/MainWindow.cs	1140	translate	P1	{0} at {1} ({2})		{0} 個，單價 {1}（{2}）	
-9ef9e4ae1c	AllaganMarket/Windows/MainWindow.cs	1140	preserve	-	C			
-d0ff867953	AllaganMarket/Windows/MainWindow.cs	1140	preserve	-	C			
-08d87e9088	AllaganMarket/Windows/MainWindow.cs	1141	translate	P1	Listed: {0}		上架：{0}	
-419d787675	AllaganMarket/Windows/MainWindow.cs	1142	translate	P1	Updated: {0}	Updated=更新#Addon:11189:0	更新：{0}	
-4918ae2856	AllaganMarket/Windows/MainWindow.cs	1148	translate	P1	Latest Data:	!Latest=最新訊息#Addon:6120:0	最新資料：	reject Latest: news label 最新訊息
-17f73c3805	AllaganMarket/Windows/MainWindow.cs	1149	translate	P1	Source: {0}		來源：{0}	
-d8f457580d	AllaganMarket/Windows/MainWindow.cs	1152	translate	P1	Unit Price NQ: {0}	NQ=普通#Addon:1434:0	普通單價：{0}	
-71ade4069e	AllaganMarket/Windows/MainWindow.cs	1157	translate	P1	Unit Price HQ: {0}	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	優質單價：{0}	
-8bc0e98bcd	AllaganMarket/Windows/MainWindow.cs	1168	internal-id	-	RightClick			
-1565475dec	AllaganMarket/Windows/MainWindow.cs	1171	preserve	-	RightClick			
-51de268890	AllaganMarket/Windows/MainWindow.cs	1186	internal-id	-	buttonBar			
-6c701c14e4	AllaganMarket/Windows/MainWindow.cs	1196	internal-id	-	Name			search filter key
-f1a3889162	AllaganMarket/Windows/MainWindow.cs	1199	internal-id	-	Name			
-b4e528d318	AllaganMarket/Windows/MainWindow.cs	1202	internal-id	-	Name			
-b85e1b8761	AllaganMarket/Windows/MainWindow.cs	1206	translate	P1	Search		搜尋	measures the width of the Search: label
-7272b0ac2f	AllaganMarket/Windows/MainWindow.cs	1208	translate	P1	Search:		搜尋：	
-8e14f937e3	AllaganMarket/Windows/MainWindow.cs	1211	internal-id	-				
-54b9bfa16d	AllaganMarket/Windows/MainWindow.cs	1217	internal-id	-	Name			
-9621f14ead	AllaganMarket/Windows/MainWindow.cs	1220	internal-id	-	Name			
-5ca577adc3	AllaganMarket/Windows/MainWindow.cs	1223	internal-id	-	Name			
-73ad4f81f7	AllaganMarket/Windows/MainWindow.cs	1234	translate	P1	Clear search		清除搜尋	
-19351cd710	AllaganMarket/Windows/MainWindow.cs	1243	translate	P1	Show empty slots:		顯示空格：	
-62e8be44d5	AllaganMarket/Windows/MainWindow.cs	1283	preserve	-	{0}			
-1983bcc936	AllaganMarket/Windows/MainWindow.cs	1285	internal-id	-	SDMPicker			
-8e3cda02be	AllaganMarket/Windows/MainWindow.cs	1289	internal-id	-	SDMPicker			popup ID
-b4e9100d8e	AllaganMarket/Windows/MainWindow.cs	1293	translate	P1	Date Range		日期範圍	
-20222e2590	AllaganMarket/Windows/MainWindow.cs	1298	translate	P1	Since Today		今天以來	
-58ab374993	AllaganMarket/Windows/MainWindow.cs	1313	translate	P1	Toggle search bar		切換搜尋列	
-4d95075749	AllaganMarket/Windows/MainWindow.cs	1352	translate	P1	All Retainers/Worlds		所有僱員／World	
-31fca8e356	AllaganMarket/Windows/MainWindow.cs	1358	translate	P1	Unknown Character/Retainer	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0;Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	未知角色／僱員	
-82ec5a6368	AllaganMarket/Windows/MainWindow.cs	1364	translate	P1	Unknown World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	未知 World	
-3414c4d2c6	AllaganMarket/Windows/MainWindow.cs	1367	translate	P1	Unknown		未知	
+f692f98169	AllaganMarket/Windows/MainWindow.cs	300	translate	P1	Export Current Sales (Filtered)		匯出目前出售中的商品（已篩選）	
+5cdf2bb923	AllaganMarket/Windows/MainWindow.cs	303	translate	P1	Select a save location		選擇儲存位置	
+a0621fd584	AllaganMarket/Windows/MainWindow.cs	304	preserve	-	*.csv			
+bf1c26cc37	AllaganMarket/Windows/MainWindow.cs	305	preserve	-	Current Sales(Filtered).csv			
+735c8070f4	AllaganMarket/Windows/MainWindow.cs	306	preserve	-	.csv			
+3bc1ae0ca5	AllaganMarket/Windows/MainWindow.cs	318	translate	P1	Export History (CSV)	!History=履歷#Addon:466:0;!History=歷史記錄#Addon:1165:0;!History=顯示履歷#Addon:1961:0;!History=交易履歷#Addon:1970:0;!History=通知#Addon:4515:0;!History=話題記錄#Addon:7155:0;!History=常用列表#Addon:8487:0;!History=列表#Addon:13299:0	匯出出售記錄（CSV）	reject History: other history lists; this is the sale history
+1f276612e7	AllaganMarket/Windows/MainWindow.cs	321	translate	P1	Select a save location		選擇儲存位置	
+edf19d7ec9	AllaganMarket/Windows/MainWindow.cs	322	preserve	-	*.csv			
+ab599644c7	AllaganMarket/Windows/MainWindow.cs	323	preserve	-	Sales History.csv			
+94f42db02b	AllaganMarket/Windows/MainWindow.cs	324	preserve	-	.csv			
+e3b54257d3	AllaganMarket/Windows/MainWindow.cs	334	translate	P1	Export History (Filtered)	!History=履歷#Addon:466:0;!History=歷史記錄#Addon:1165:0;!History=顯示履歷#Addon:1961:0;!History=交易履歷#Addon:1970:0;!History=通知#Addon:4515:0;!History=話題記錄#Addon:7155:0;!History=常用列表#Addon:8487:0;!History=列表#Addon:13299:0	匯出出售記錄（已篩選）	reject History: other history lists; this is the sale history
+29efb316d9	AllaganMarket/Windows/MainWindow.cs	337	translate	P1	Select a save location		選擇儲存位置	
+5c335931d5	AllaganMarket/Windows/MainWindow.cs	338	preserve	-	*.csv			
+efa8601ee4	AllaganMarket/Windows/MainWindow.cs	339	preserve	-	Sales History(Filtered).csv			
+fd97d4200c	AllaganMarket/Windows/MainWindow.cs	340	preserve	-	.csv			
+dcba4e8983	AllaganMarket/Windows/MainWindow.cs	352	translate	P1	Export Sales Summary (CSV)		匯出出售摘要（CSV）	
+c886d93778	AllaganMarket/Windows/MainWindow.cs	355	translate	P1	Select a save location		選擇儲存位置	
+2867645ff9	AllaganMarket/Windows/MainWindow.cs	356	preserve	-	*.csv			
+746bc67068	AllaganMarket/Windows/MainWindow.cs	357	preserve	-	Sales Summary.csv			
+441b2b0551	AllaganMarket/Windows/MainWindow.cs	358	preserve	-	.csv			
+6ec6251bc6	AllaganMarket/Windows/MainWindow.cs	368	translate	P1	Export Sales Summary (Filtered)		匯出出售摘要（已篩選）	
+027f031b1a	AllaganMarket/Windows/MainWindow.cs	371	translate	P1	Select a save location		選擇儲存位置	
+a9a81a7a1f	AllaganMarket/Windows/MainWindow.cs	372	preserve	-	*.csv			
+2f7b81b2dc	AllaganMarket/Windows/MainWindow.cs	373	preserve	-	Sales Summary(Filtered).csv			
+8d6e745569	AllaganMarket/Windows/MainWindow.cs	374	preserve	-	.csv			
+5576247d66	AllaganMarket/Windows/MainWindow.cs	399	preserve	-	?			
+120ba2428b	AllaganMarket/Windows/MainWindow.cs	412	preserve	-	?			
+5fb337f462	AllaganMarket/Windows/MainWindow.cs	419	translate	P1	When searching the following operators can be used to compare: 		搜尋時可使用下列運算子進行比較：	
+b0e2307a02	AllaganMarket/Windows/MainWindow.cs	421	translate	P1	=, for exact comparisons		=，完全相符比較	
+3005508604	AllaganMarket/Windows/MainWindow.cs	422	translate	P1	!, for inequality comparisons		!，不相等比較	
+5638878dea	AllaganMarket/Windows/MainWindow.cs	423	translate	P1	||, search multiple expressions using OR		||，以 OR 搜尋多個運算式	
+e1b7c2e8f1	AllaganMarket/Windows/MainWindow.cs	424	translate	P1	&&, search multiple expressions using AND		&&，以 AND 搜尋多個運算式	
+5bad4f1a4f	AllaganMarket/Windows/MainWindow.cs	431	preserve	-	?			
+10e398c177	AllaganMarket/Windows/MainWindow.cs	438	translate	P1	When searching the following operators can be used to compare: 		搜尋時可使用下列運算子進行比較：	
+d2dd470eae	AllaganMarket/Windows/MainWindow.cs	440	translate	P1	>, >=, <, <=, =, for numeric comparisons		>, >=, <, <=, =，數值比較	
+9b83f09252	AllaganMarket/Windows/MainWindow.cs	441	translate	P1	=, for exact comparisons		=，完全相符比較	
+bd5c1799e9	AllaganMarket/Windows/MainWindow.cs	442	translate	P1	!, for inequality comparisons		!，不相等比較	
+fd1754c3bf	AllaganMarket/Windows/MainWindow.cs	443	translate	P1	||, search multiple expressions using OR		||，以 OR 搜尋多個運算式	
+f451d77b9a	AllaganMarket/Windows/MainWindow.cs	444	translate	P1	&&, search multiple expressions using AND		&&，以 AND 搜尋多個運算式	
+ac8731d280	AllaganMarket/Windows/MainWindow.cs	451	preserve	-	?			
+77019bb2bc	AllaganMarket/Windows/MainWindow.cs	458	translate	P1	When searching the following operators can be used to compare: 		搜尋時可使用下列運算子進行比較：	
+e42600e890	AllaganMarket/Windows/MainWindow.cs	460	translate	P1	2 hours ago, finds all entries 2 hours and greater		2 hours ago，找出所有 2 小時以前的項目	the search parser reads English time units, so the example stays English
+9d63b284a4	AllaganMarket/Windows/MainWindow.cs	461	translate	P1	>, >=, <, <=, =, for date comparisons		>, >=, <, <=, =，日期比較	
+b0127bc44a	AllaganMarket/Windows/MainWindow.cs	462	translate	P1	=, for exact comparisons		=，完全相符比較	
+12adc6ea2b	AllaganMarket/Windows/MainWindow.cs	463	translate	P1	!, for inequality comparisons		!，不相等比較	
+d1e3019408	AllaganMarket/Windows/MainWindow.cs	464	translate	P1	||, search multiple expressions using OR		||，以 OR 搜尋多個運算式	
+7fccd3159d	AllaganMarket/Windows/MainWindow.cs	465	translate	P1	&&, search multiple expressions using AND		&&，以 AND 搜尋多個運算式	
+0f26128e26	AllaganMarket/Windows/MainWindow.cs	507	preserve	-	rc_			
+bfe37d14cb	AllaganMarket/Windows/MainWindow.cs	515	translate	P1	Delete Character	Delete Character=刪除角色#Lobby:20:3	刪除角色	
+2d85a49349	AllaganMarket/Windows/MainWindow.cs	517	translate	P1	Delete Character?	Delete Character=刪除角色#Lobby:20:3	刪除角色？	popup ID prefix; the ##dc_ suffix stays
+6e4dbdc632	AllaganMarket/Windows/MainWindow.cs	527	translate	P1	Delete Character?	Delete Character=刪除角色#Lobby:20:3	刪除角色？	
+eaa1086acf	AllaganMarket/Windows/MainWindow.cs	536	translate	P1	Are you sure you want to delete this character? Any retainers owned by this retainer will also be removed.		確定要刪除這個角色嗎？此角色擁有的所有僱員也會一併移除。	English says owned by this retainer; translated as the owning character it means
+6633226352	AllaganMarket/Windows/MainWindow.cs	537	translate	P1	Confirm		確認	
+82da63c540	AllaganMarket/Windows/MainWindow.cs	549	translate	P1	Cancel		取消	
+6c2e08f639	AllaganMarket/Windows/MainWindow.cs	575	internal-id	-	characters			
+4c8f601121	AllaganMarket/Windows/MainWindow.cs	578	internal-id	-	mainSection			
+906a3926ae	AllaganMarket/Windows/MainWindow.cs	584	translate	P1	No characters found. Please login.		找不到角色。請登入。	
+97138aa1b8	AllaganMarket/Windows/MainWindow.cs	590	translate	P1	No worlds found. Please login.		找不到 World。請登入。	
+39b8282fed	AllaganMarket/Windows/MainWindow.cs	609	translate	P1	Left Click: Select/Unselect	Unselect=解除設定#Addon:1313:0;Unselect=解除選擇#Addon:10091:0	左鍵點擊：選擇／解除選擇	
+de6b4ea214	AllaganMarket/Windows/MainWindow.cs	610	translate	P1	Arrow: Collapse/Uncollapse		箭頭：收合／展開	
+3059784c94	AllaganMarket/Windows/MainWindow.cs	617	preserve	-	world_			
+63961b5f51	AllaganMarket/Windows/MainWindow.cs	650	translate	P1	Left Click: Select/Unselect	Unselect=解除設定#Addon:1313:0;Unselect=解除選擇#Addon:10091:0	左鍵點擊：選擇／解除選擇	
+2ca282d47e	AllaganMarket/Windows/MainWindow.cs	651	translate	P1	Right Click: Menu		右鍵點擊：選單	
+be7ca39fa2	AllaganMarket/Windows/MainWindow.cs	657	internal-id	-	rc_			
+7553ca5df4	AllaganMarket/Windows/MainWindow.cs	717	translate	P1	Class: {0}	Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0	職業：{0}	
+a5dbbfc495	AllaganMarket/Windows/MainWindow.cs	717	translate	P1	Unknown Class	Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0	未知職業	
+081830a231	AllaganMarket/Windows/MainWindow.cs	718	translate	P1	Level: {0}		等級：{0}	
+b69ad505d7	AllaganMarket/Windows/MainWindow.cs	719	translate	P1	Left Click: Select/Unselect	Unselect=解除設定#Addon:1313:0;Unselect=解除選擇#Addon:10091:0	左鍵點擊：選擇／解除選擇	
+0fc50fde0f	AllaganMarket/Windows/MainWindow.cs	720	translate	P1	Right Click: Menu		右鍵點擊：選單	
+0b5160eff8	AllaganMarket/Windows/MainWindow.cs	726	internal-id	-	rc_			
+9d9dc8e753	AllaganMarket/Windows/MainWindow.cs	746	internal-id	-	bottomBar			
+57c182fb68	AllaganMarket/Windows/MainWindow.cs	760	internal-id	-	saleItems			
+9faee92c17	AllaganMarket/Windows/MainWindow.cs	764	internal-id	-	mainSection			
+2fde9176a9	AllaganMarket/Windows/MainWindow.cs	768	internal-id	-	mainTabs			
+c192816aa2	AllaganMarket/Windows/MainWindow.cs	771	translate	P1	Currently Selling		出售中	
+660ea6b90b	AllaganMarket/Windows/MainWindow.cs	775	translate	P1	These are the items you currently have for sale.	For Sale=出售#Addon:946:0;For Sale=土地購買#Addon:6365:0	這些是你目前出售中的道具。	
+1ca2db340b	AllaganMarket/Windows/MainWindow.cs	782	translate	P1	Sale History	Sale History=出售記錄#Addon:4810:0	出售記錄	
+35affe93d3	AllaganMarket/Windows/MainWindow.cs	786	translate	P1	These are the items that you have sold.		這些是你已售出的道具。	
+bc292ec441	AllaganMarket/Windows/MainWindow.cs	793	translate	P1	Sale Summary		出售摘要	
+7c692fd636	AllaganMarket/Windows/MainWindow.cs	798	translate	P1	Provides a groupable list of items you have sold over a given period.		提供指定期間內已售出道具的可分組列表。	
+5cbab630e8	AllaganMarket/Windows/MainWindow.cs	808	internal-id	-	bottomBar			
+aed45a43e7	AllaganMarket/Windows/MainWindow.cs	816	translate	P1	It looks like you opened your retainer before this plugin loaded. Please go back to the retainer list and reopen the retainer. The only time this happens is when the plugin is updated or you have just installed the plugin.	plugin=插件#glossary	你似乎在此插件載入前就開啟了僱員介面。請回到僱員列表，重新開啟該僱員的介面。只有在插件更新或剛安裝插件時才會發生這種情況。	
+24c4fadc9c	AllaganMarket/Windows/MainWindow.cs	824	translate	P1	{0} items for sale on {1} worth {2}	!Items for Sale=商品列表#Addon:6955:0;!Items for Sale=市場#Addon:12586:0	{1} 上有 {0} 件出售中道具，價值 {2}	reject Items for Sale: market UI label; here a count of listed items
+b3d8ba6215	AllaganMarket/Windows/MainWindow.cs	824	preserve	-	C			
+eae043ab57	AllaganMarket/Windows/MainWindow.cs	830	translate	P1	{0} items sold on {1} worth {2}		{1} 上已售出 {0} 件道具，價值 {2}	
+d6a6a9ae22	AllaganMarket/Windows/MainWindow.cs	830	preserve	-	C			
+0b091ae8b2	AllaganMarket/Windows/MainWindow.cs	838	translate	P1	{0} has {1} stored.		{0} 存有 {1}。	
+930fdf1fa4	AllaganMarket/Windows/MainWindow.cs	838	preserve	-	C			
+a585c7c2a1	AllaganMarket/Windows/MainWindow.cs	846	internal-id	-	filterMenu			
+703716ce58	AllaganMarket/Windows/MainWindow.cs	849	internal-id	-	searchMain			
+5d14d4ef58	AllaganMarket/Windows/MainWindow.cs	869	internal-id	-	bottomBar			
+3c3595a9e7	AllaganMarket/Windows/MainWindow.cs	881	translate	P1	Clear search		清除搜尋	
+687b7c2a32	AllaganMarket/Windows/MainWindow.cs	896	internal-id	-	currentlySelling			
+fa5fc6480f	AllaganMarket/Windows/MainWindow.cs	939	translate	P1	No sales tracked yet, please visit a retainer to perform an initial scan on their sales.		尚未追蹤任何販售資料。請與僱員互動，首次掃描該僱員的販售資料。	
+fc3e046444	AllaganMarket/Windows/MainWindow.cs	956	internal-id	-	item_{0}			
+e51af6340a	AllaganMarket/Windows/MainWindow.cs	964	internal-id	-	icon_{0}			
+17ade6e6cb	AllaganMarket/Windows/MainWindow.cs	980	internal-id	-	info_{0}			
+25115a2751	AllaganMarket/Windows/MainWindow.cs	989	translate	P1	{0} at {1} ({2})		{0} 個，單價 {1}（{2}）	
+610f7b8b4b	AllaganMarket/Windows/MainWindow.cs	989	preserve	-	C			
+12db0f1a54	AllaganMarket/Windows/MainWindow.cs	989	preserve	-	C			
+102cf9915f	AllaganMarket/Windows/MainWindow.cs	990	translate	P1	Sold on {0}		售出於 {0}	
+34e0cd15d6	AllaganMarket/Windows/MainWindow.cs	997	internal-id	-	RightClick			
+53f6e4e7bc	AllaganMarket/Windows/MainWindow.cs	1000	preserve	-	RightClick			
+8c25208d7e	AllaganMarket/Windows/MainWindow.cs	1028	internal-id	-	item_{0}			
+1145b10817	AllaganMarket/Windows/MainWindow.cs	1038	translate	P1	Empty Slot		空格	
+99cd081272	AllaganMarket/Windows/MainWindow.cs	1046	translate	P1	Unknown Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	未知角色	
+667a520192	AllaganMarket/Windows/MainWindow.cs	1058	internal-id	-	icon_{0}			
+0e22d5b909	AllaganMarket/Windows/MainWindow.cs	1076	internal-id	-	info_{0}			
+e0e92a08b5	AllaganMarket/Windows/MainWindow.cs	1095	translate	P1	You have been undercut on this item by {0} {1}	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;undercut=壓價#glossary	這件道具被壓價了，價差為 {0} {1}	reject You: emote target text, not the pronoun
+81290bbbcd	AllaganMarket/Windows/MainWindow.cs	1102	translate	P1	{0} at {1} ({2})		{0} 個，單價 {1}（{2}）	
+ffbc70d99b	AllaganMarket/Windows/MainWindow.cs	1102	preserve	-	C			
+fc748d9e29	AllaganMarket/Windows/MainWindow.cs	1102	preserve	-	C			
+3717f27af2	AllaganMarket/Windows/MainWindow.cs	1103	translate	P1	Listed: {0}		上架：{0}	
+e324fef54d	AllaganMarket/Windows/MainWindow.cs	1112	translate	P1	Updated: {0}	Updated=更新#Addon:11189:0	更新：{0}	
+8aa3b63055	AllaganMarket/Windows/MainWindow.cs	1124	preserve	-	{0}			
+9943d46072	AllaganMarket/Windows/MainWindow.cs	1125	preserve	-	{0}			
+01cbc0af5f	AllaganMarket/Windows/MainWindow.cs	1125	translate	P1	Unknown		未知	
+15e9ffb1e1	AllaganMarket/Windows/MainWindow.cs	1126	preserve	-	{0}			
+74826d8d86	AllaganMarket/Windows/MainWindow.cs	1128	translate	P1	{0} at {1} ({2})		{0} 個，單價 {1}（{2}）	
+9ef9e4ae1c	AllaganMarket/Windows/MainWindow.cs	1128	preserve	-	C			
+d0ff867953	AllaganMarket/Windows/MainWindow.cs	1128	preserve	-	C			
+08d87e9088	AllaganMarket/Windows/MainWindow.cs	1129	translate	P1	Listed: {0}		上架：{0}	
+419d787675	AllaganMarket/Windows/MainWindow.cs	1130	translate	P1	Updated: {0}	Updated=更新#Addon:11189:0	更新：{0}	
+4918ae2856	AllaganMarket/Windows/MainWindow.cs	1136	translate	P1	Latest Data:	!Latest=最新訊息#Addon:6120:0	最新資料：	reject Latest: news label 最新訊息
+17f73c3805	AllaganMarket/Windows/MainWindow.cs	1137	translate	P1	Source: {0}		來源：{0}	
+d8f457580d	AllaganMarket/Windows/MainWindow.cs	1140	translate	P1	Unit Price NQ: {0}	NQ=普通#Addon:1434:0	普通單價：{0}	
+71ade4069e	AllaganMarket/Windows/MainWindow.cs	1145	translate	P1	Unit Price HQ: {0}	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	優質單價：{0}	
+8bc0e98bcd	AllaganMarket/Windows/MainWindow.cs	1156	internal-id	-	RightClick			
+1565475dec	AllaganMarket/Windows/MainWindow.cs	1159	preserve	-	RightClick			
+51de268890	AllaganMarket/Windows/MainWindow.cs	1174	internal-id	-	buttonBar			
+6c701c14e4	AllaganMarket/Windows/MainWindow.cs	1184	internal-id	-	Name			search filter key
+f1a3889162	AllaganMarket/Windows/MainWindow.cs	1187	internal-id	-	Name			
+b4e528d318	AllaganMarket/Windows/MainWindow.cs	1190	internal-id	-	Name			
+b85e1b8761	AllaganMarket/Windows/MainWindow.cs	1194	translate	P1	Search		搜尋	measures the width of the Search: label
+7272b0ac2f	AllaganMarket/Windows/MainWindow.cs	1196	translate	P1	Search:		搜尋：	
+8e14f937e3	AllaganMarket/Windows/MainWindow.cs	1199	internal-id	-				
+54b9bfa16d	AllaganMarket/Windows/MainWindow.cs	1205	internal-id	-	Name			
+9621f14ead	AllaganMarket/Windows/MainWindow.cs	1208	internal-id	-	Name			
+5ca577adc3	AllaganMarket/Windows/MainWindow.cs	1211	internal-id	-	Name			
+73ad4f81f7	AllaganMarket/Windows/MainWindow.cs	1222	translate	P1	Clear search		清除搜尋	
+19351cd710	AllaganMarket/Windows/MainWindow.cs	1231	translate	P1	Show empty slots:		顯示空格：	
+62e8be44d5	AllaganMarket/Windows/MainWindow.cs	1271	preserve	-	{0}			
+1983bcc936	AllaganMarket/Windows/MainWindow.cs	1273	internal-id	-	SDMPicker			
+8e3cda02be	AllaganMarket/Windows/MainWindow.cs	1277	internal-id	-	SDMPicker			popup ID
+b4e9100d8e	AllaganMarket/Windows/MainWindow.cs	1281	translate	P1	Date Range		日期範圍	
+20222e2590	AllaganMarket/Windows/MainWindow.cs	1286	translate	P1	Since Today		今天以來	
+58ab374993	AllaganMarket/Windows/MainWindow.cs	1301	translate	P1	Toggle search bar		切換搜尋列	
+4d95075749	AllaganMarket/Windows/MainWindow.cs	1340	translate	P1	All Retainers/Worlds		所有僱員／World	
+31fca8e356	AllaganMarket/Windows/MainWindow.cs	1346	translate	P1	Unknown Character/Retainer	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0;Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	未知角色／僱員	
+82ec5a6368	AllaganMarket/Windows/MainWindow.cs	1352	translate	P1	Unknown World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	未知 World	
+3414c4d2c6	AllaganMarket/Windows/MainWindow.cs	1355	translate	P1	Unknown		未知	
 df683f4ed4	AllaganMarket/Windows/OverlayWindow.cs	37	preserve	-				
 8438531d4c	AllaganMarket/Windows/OverlayWindow.cs	237	log	-	Failed to wrangle imgui window into position			
 6504c37b5b	AllaganMarket/Windows/RetainerListOverlayWindow.cs	54	preserve	-	Retainer List Overlay	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;overlay=覆蓋層#glossary		window name

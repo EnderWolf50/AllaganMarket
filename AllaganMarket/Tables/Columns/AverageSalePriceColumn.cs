@@ -23,7 +23,7 @@ public class AverageSalePriceColumn(NumberFormatInfo gilFormat, ImGuiService imG
 
     public override string Version { get; } = "1.0.0";
 
-    public override string? RenderName { get; set; } = null;
+    public override string? RenderName { get; set; } = Loc.T("Avg. Sale Price");
 
     public override int Width { get; set; } = 80;
 
