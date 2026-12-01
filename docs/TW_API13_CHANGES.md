@@ -15,6 +15,7 @@
 
 - Localize sales table headers through RenderName and the settings sidebar through the existing category formatter. AllaganLib.Interface 1.3.7 uses RenderName in both drawing and its CSV export. Sales exports use the existing CSV writer with each column’s English Name and current filtered or unfiltered rows.
 - Traditional Chinese (Taiwan) interface localization: added `AllaganMarket/Loc.cs`, embedded `AllaganMarket/Localization/zh-TW.json` (254 catalog entries) in `AllaganMarket/AllaganMarket.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped the player-facing strings of the windows, overlays, menus, settings, features, column help texts, chat and server info bar notifications and command help in `Loc.T`/`Loc.F` (active only while Dalamud's `UiLanguage` is `tw`, English otherwise). `AllaganMarketPlugin` calls `Loc.Init` in its constructor and re-implements `IDisposable` (`public new void Dispose()`, since `HostedPlugin.Dispose` is not virtual) to call `Loc.Dispose`. Hard-coded `Punchline` and `Description` in `AllaganMarket/AllaganMarket.json`. Left in English on purpose: the plugin and window names, table column names (AllaganLib uses a column's `Name` as its filter ImGui ID and as the CSV export header, `RenderTable.cs:145` in AllaganLib 1.3.7), table cell values (`true`/`false`, `N/A`, `HQ`/`NQ`), CSV headers, the English time units the search parser reads (`Extensions/StringExtensions.cs`), and every string drawn by AllaganLib itself.
+- Kept-English decisions (the user's sheet): the three retainer overlay window names show 僱員列表覆蓋層, 僱員販售列表覆蓋層 and 僱員販售覆蓋層 through `Loc.Label` (added to `AllaganMarket/Loc.cs`; the English stays the ImGui ID), and every World in a translation now says 伺服器 (the World column header and help, the sale summary grouping, 找不到伺服器, 所有僱員／伺服器, 未知伺服器). The IsHQ column's `true`/`false` stay English: AllaganLib.Interface 1.3.7 `BooleanColumn` draws them as the choices of its `ChoiceColumnFilter` and compares the chosen value against `CurrentValue`, so they cannot change without a logic change.
 
 ## Build and package
 
@@ -59,6 +60,7 @@ Pending in the Taiwan client:
 - Verify local market-board price caching and undercut/sale chat notifications, and observe whether Universalis API/websocket queries return data or degrade cleanly for Taiwan world IDs.
 
 - Pending in game: In tw, check the settings sidebar and the current sales, sale history and sale summary headers, including 是否為優質？. Export filtered and unfiltered CSVs and check the English headers. Switch to English and reload to verify the original header and category wording.
+- Pending in game (kept-English decisions): with Dalamud language `tw`, open the retainer list, sell list and sell windows with the overlays shown and check they still attach and open; check the World column header and the World texts in the main window say 伺服器; switch to English and check the overlays and World texts are English again.
 
 ## Rebase policy
 

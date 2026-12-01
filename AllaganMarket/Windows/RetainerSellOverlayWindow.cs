@@ -57,7 +57,7 @@ public class RetainerSellOverlayWindow : OverlayWindow
         ShowRetainerOverlaySetting retainerOverlaySetting,
         IRetainerMarketService retainerMarketService,
         UndercutService undercutService)
-        : base(addonLifecycle, gameGui, logger, mediator, imGuiService, "Retainer Sell Overlay")
+        : base(addonLifecycle, gameGui, logger, mediator, imGuiService, Loc.Label("Retainer Sell Overlay"))
     {
         this.characterMonitorService = characterMonitorService;
         this.saleTrackerService = saleTrackerService;

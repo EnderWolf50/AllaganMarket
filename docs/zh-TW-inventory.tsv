@@ -39,7 +39,7 @@ ebdea9bb38	AllaganMarket/Debuggers/MarketCacheDebuggerPane.cs	128	preserve	-	N
 2781e089dd	AllaganMarket/Debuggers/RetainerDebuggerPane.cs	77	translate	P2	Character Id	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色 ID	
 f0c7ad1877	AllaganMarket/Debuggers/RetainerDebuggerPane.cs	78	translate	P2	Owner Id	!Owner=房主#Addon:6383:0;!Owner=主人#Addon:6495:0	擁有者 ID	reject Owner: housing/minion owner; here the owning character
 a694e85f02	AllaganMarket/Debuggers/RetainerDebuggerPane.cs	79	translate	P2	Name		名稱	
-6391899aab	AllaganMarket/Debuggers/RetainerDebuggerPane.cs	80	translate	P2	World Id	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World ID	
+6391899aab	AllaganMarket/Debuggers/RetainerDebuggerPane.cs	80	translate	P2	World Id	World=伺服器#glossary	伺服器 ID	
 5ef71a813f	AllaganMarket/Debuggers/RetainerDebuggerPane.cs	81	translate	P2	ClassJob Id		ClassJob ID	
 1e2e98c1c8	AllaganMarket/Debuggers/RetainerDebuggerPane.cs	82	translate	P2	Level		等級	
 4b07fcca04	AllaganMarket/Debuggers/RetainerDebuggerPane.cs	83	translate	P2	Display Order		顯示順序	
@@ -122,7 +122,7 @@ c10794b33a	AllaganMarket/Extensions/ComparisonExtensions.cs	422	parser	-	<=
 f6c3dd8461	AllaganMarket/Extensions/DebugExtensions.cs	10	log	-	Event: {0}, Item: {1}, World: {2}, Listings: {3}	Event=劇情#Addon:665:0;Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		debug string
 c16a557331	AllaganMarket/Extensions/SaleSummaryGroupExtensions.cs	11	translate	P1	None		無	
 443e14f0ca	AllaganMarket/Extensions/SaleSummaryGroupExtensions.cs	12	translate	P1	Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	道具	
-0feb9cc6e4	AllaganMarket/Extensions/SaleSummaryGroupExtensions.cs	13	translate	P1	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World	
+0feb9cc6e4	AllaganMarket/Extensions/SaleSummaryGroupExtensions.cs	13	translate	P1	World	World=伺服器#glossary	伺服器	
 5ece6dac2b	AllaganMarket/Extensions/SaleSummaryGroupExtensions.cs	14	translate	P1	Is HQ	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	是否優質	
 a49582b0b2	AllaganMarket/Extensions/SaleSummaryGroupExtensions.cs	15	translate	P1	Owner	!Owner=房主#Addon:6383:0;!Owner=主人#Addon:6495:0	擁有者	reject Owner: housing/minion owner; here the owning character
 e484cd8107	AllaganMarket/Extensions/SaleSummaryGroupExtensions.cs	16	translate	P1	Retainer	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員	
@@ -536,8 +536,8 @@ c1e158ff70	AllaganMarket/Tables/Columns/UpdatedAtColumn.cs	28	translate	P1	Updat
 950b0b5b3a	AllaganMarket/Tables/Columns/UpdatedAtColumn.cs	41	preserve	-	1.0.0			
 21177e9b81	AllaganMarket/Tables/Columns/WorldColumn.cs	19	internal-id	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		
 bfea941906	AllaganMarket/Tables/Columns/WorldColumn.cs	21	internal-id	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		column Name: filter ImGui ID and CSV export header
-fcc331c254	AllaganMarket/Tables/Columns/WorldColumn.cs	23	translate	P1	World	World=World#Addon:13634:0	World	
-6c2aac5d5d	AllaganMarket/Tables/Columns/WorldColumn.cs	33	translate	P1	The world	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World	
+fcc331c254	AllaganMarket/Tables/Columns/WorldColumn.cs	23	translate	P1	World	World=伺服器#glossary	伺服器	
+6c2aac5d5d	AllaganMarket/Tables/Columns/WorldColumn.cs	33	translate	P1	The world	World=伺服器#glossary	伺服器	
 4a808d5a05	AllaganMarket/Tables/Columns/WorldColumn.cs	35	preserve	-	1.0.0			
 2f9f225037	AllaganMarket/Tables/Columns/WorldColumn.cs	59	external-schema	-	N/A			cell value
 e3830533b5	AllaganMarket/Tables/Fields/SaleSummaryDateRangeFormField.cs	16	preserve	-	SaleSummaryDateRange			
@@ -654,7 +654,7 @@ eaa1086acf	AllaganMarket/Windows/MainWindow.cs	536	translate	P1	Are you sure you
 6c2e08f639	AllaganMarket/Windows/MainWindow.cs	575	internal-id	-	characters			
 4c8f601121	AllaganMarket/Windows/MainWindow.cs	578	internal-id	-	mainSection			
 906a3926ae	AllaganMarket/Windows/MainWindow.cs	584	translate	P1	No characters found. Please login.		找不到角色。請登入。	
-97138aa1b8	AllaganMarket/Windows/MainWindow.cs	590	translate	P1	No worlds found. Please login.		找不到 World。請登入。	
+97138aa1b8	AllaganMarket/Windows/MainWindow.cs	590	translate	P1	No worlds found. Please login.		找不到伺服器。請登入。	
 39b8282fed	AllaganMarket/Windows/MainWindow.cs	609	translate	P1	Left Click: Select/Unselect	Unselect=解除設定#Addon:1313:0;Unselect=解除選擇#Addon:10091:0	左鍵點擊：選擇／解除選擇	
 de6b4ea214	AllaganMarket/Windows/MainWindow.cs	610	translate	P1	Arrow: Collapse/Uncollapse		箭頭：收合／展開	
 3059784c94	AllaganMarket/Windows/MainWindow.cs	617	preserve	-	world_			
@@ -744,13 +744,13 @@ b85e1b8761	AllaganMarket/Windows/MainWindow.cs	1194	translate	P1	Search		搜尋	
 b4e9100d8e	AllaganMarket/Windows/MainWindow.cs	1281	translate	P1	Date Range		日期範圍	
 20222e2590	AllaganMarket/Windows/MainWindow.cs	1286	translate	P1	Since Today		今天以來	
 58ab374993	AllaganMarket/Windows/MainWindow.cs	1301	translate	P1	Toggle search bar		切換搜尋列	
-4d95075749	AllaganMarket/Windows/MainWindow.cs	1340	translate	P1	All Retainers/Worlds		所有僱員／World	
+4d95075749	AllaganMarket/Windows/MainWindow.cs	1340	translate	P1	All Retainers/Worlds		所有僱員／伺服器	
 31fca8e356	AllaganMarket/Windows/MainWindow.cs	1346	translate	P1	Unknown Character/Retainer	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0;Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	未知角色／僱員	
-82ec5a6368	AllaganMarket/Windows/MainWindow.cs	1352	translate	P1	Unknown World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	未知 World	
+82ec5a6368	AllaganMarket/Windows/MainWindow.cs	1352	translate	P1	Unknown World	World=伺服器#glossary	未知伺服器	
 3414c4d2c6	AllaganMarket/Windows/MainWindow.cs	1355	translate	P1	Unknown		未知	
 df683f4ed4	AllaganMarket/Windows/OverlayWindow.cs	37	preserve	-				
 8438531d4c	AllaganMarket/Windows/OverlayWindow.cs	237	log	-	Failed to wrangle imgui window into position			
-6504c37b5b	AllaganMarket/Windows/RetainerListOverlayWindow.cs	54	preserve	-	Retainer List Overlay	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;overlay=覆蓋層#glossary		window name
+6504c37b5b	AllaganMarket/Windows/RetainerListOverlayWindow.cs	54	translate	P1	Retainer List Overlay	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;overlay=覆蓋層#glossary	僱員列表覆蓋層	window name; Loc.Label
 6a89ece883	AllaganMarket/Windows/RetainerListOverlayWindow.cs	66	preserve	-	RetainerList			
 759d1eaa6e	AllaganMarket/Windows/RetainerListOverlayWindow.cs	121	preserve	-	Allagan Market	Market=市場#Addon:6556:0		plugin name
 f2b53ec51f	AllaganMarket/Windows/RetainerListOverlayWindow.cs	131	translate	P1	Open the Allagan Market main window.	!Market=市場#Addon:6556:0	開啟 Allagan Market 主視窗。	reject Market: part of the plugin name Allagan Market
@@ -774,7 +774,7 @@ a912e626fe	AllaganMarket/Windows/RetainerListOverlayWindow.cs	241	preserve	-	 (
 dda0033938	AllaganMarket/Windows/RetainerListOverlayWindow.cs	241	preserve	-	)			
 5ea6b886ca	AllaganMarket/Windows/RetainerListOverlayWindow.cs	250	translate	P1	No retainers left to update.		沒有需要更新的僱員了。	
 1d35045799	AllaganMarket/Windows/RetainerListOverlayWindow.cs	255	translate	P1	Please login.		請登入。	
-542d194bec	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	61	preserve	-	Retainer Sell List Overlay	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;overlay=覆蓋層#glossary		window name
+542d194bec	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	61	translate	P1	Retainer Sell List Overlay	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;overlay=覆蓋層#glossary	僱員販售列表覆蓋層	window name; Loc.Label
 94e1761cb8	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	75	preserve	-	RetainerSellList			
 8c40e464a3	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	128	preserve	-	Allagan Market	Market=市場#Addon:6556:0		plugin name
 9f87c95aa6	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	138	translate	P1	Open the Allagan Market main window.	!Market=市場#Addon:6556:0	開啟 Allagan Market 主視窗。	reject Market: part of the plugin name Allagan Market
@@ -804,7 +804,7 @@ a3746e205f	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	265	translate	
 5ae98f5cf0	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	267	translate	P1	N/A		N/A	
 ba4194a6b7	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	274	translate	P1	No items left to update.		沒有需要更新的道具了。	
 0558152803	AllaganMarket/Windows/RetainerSellListOverlayWindow.cs	279	translate	P1	Please login.		請登入。	
-0e3f30c8f7	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	60	preserve	-	Retainer Sell Overlay	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;overlay=覆蓋層#glossary		window name
+0e3f30c8f7	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	60	translate	P1	Retainer Sell Overlay	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;overlay=覆蓋層#glossary	僱員販售覆蓋層	window name; Loc.Label
 cf53b253a4	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	73	preserve	-	RetainerSell			
 bff85e82c7	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	151	preserve	-	Allagan Market	Market=市場#Addon:6556:0		plugin name
 5943f61ba9	AllaganMarket/Windows/RetainerSellOverlayWindow.cs	161	translate	P1	Open the Allagan Market main window.	!Market=市場#Addon:6556:0	開啟 Allagan Market 主視窗。	reject Market: part of the plugin name Allagan Market
